@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "tracked_files_reviewed": 260,
+  "secret_patterns": "common GitHub/cloud/API/private key patterns and nonempty .env assignments",
+  "prohibited_data_files": 0,
+  "matches": 0,
+  "limitation": "Pattern-based scan, not exhaustive proof of absence of secrets."
+}

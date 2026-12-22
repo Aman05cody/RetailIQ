@@ -1,0 +1,35 @@
+EVALUATE
+VAR checks = UNION(
+    ROW("Check", "2018-05 Merchandise YoY Growth", "Expected", 0.9976870600244307, "Actual", CALCULATE([Merchandise YoY Growth], 'dim_date'[month_start] = DATE(2018,5,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-05 Merchandise 3M Moving Average", "Expected", 968145.01, "Actual", CALCULATE([Merchandise 3M Moving Average], 'dim_date'[month_start] = DATE(2018,5,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-06 Merchandise Sales", "Expected", 856077.86, "Actual", CALCULATE([Merchandise Sales], 'dim_date'[month_start] = DATE(2018,6,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-06 Merchandise MoM Growth", "Expected", -0.1242570608204111, "Actual", CALCULATE([Merchandise MoM Growth], 'dim_date'[month_start] = DATE(2018,6,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-06 Merchandise YoY Growth", "Expected", 1.0289889607205214, "Actual", CALCULATE([Merchandise YoY Growth], 'dim_date'[month_start] = DATE(2018,6,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-06 Merchandise 3M Moving Average", "Expected", 935718.88, "Actual", CALCULATE([Merchandise 3M Moving Average], 'dim_date'[month_start] = DATE(2018,6,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-07 Merchandise Sales", "Expected", 867953.46, "Actual", CALCULATE([Merchandise Sales], 'dim_date'[month_start] = DATE(2018,7,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-07 Merchandise MoM Growth", "Expected", 0.013872102708041, "Actual", CALCULATE([Merchandise MoM Growth], 'dim_date'[month_start] = DATE(2018,7,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-07 Merchandise YoY Growth", "Expected", 0.802212030734263, "Actual", CALCULATE([Merchandise YoY Growth], 'dim_date'[month_start] = DATE(2018,7,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-07 Merchandise 3M Moving Average", "Expected", 900525.3366666666, "Actual", CALCULATE([Merchandise 3M Moving Average], 'dim_date'[month_start] = DATE(2018,7,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-08 Merchandise Sales", "Expected", 838576.64, "Actual", CALCULATE([Merchandise Sales], 'dim_date'[month_start] = DATE(2018,8,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-08 Merchandise MoM Growth", "Expected", -0.0338460774152568, "Actual", CALCULATE([Merchandise MoM Growth], 'dim_date'[month_start] = DATE(2018,8,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-08 Merchandise YoY Growth", "Expected", 0.5117668893637404, "Actual", CALCULATE([Merchandise YoY Growth], 'dim_date'[month_start] = DATE(2018,8,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-08 Merchandise 3M Moving Average", "Expected", 854202.6533333333, "Actual", CALCULATE([Merchandise 3M Moving Average], 'dim_date'[month_start] = DATE(2018,8,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-09 Merchandise Sales", "Expected", BLANK(), "Actual", CALCULATE([Merchandise Sales], 'dim_date'[month_start] = DATE(2018,9,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-09 Merchandise MoM Growth", "Expected", BLANK(), "Actual", CALCULATE([Merchandise MoM Growth], 'dim_date'[month_start] = DATE(2018,9,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-09 Merchandise YoY Growth", "Expected", BLANK(), "Actual", CALCULATE([Merchandise YoY Growth], 'dim_date'[month_start] = DATE(2018,9,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-09 Merchandise 3M Moving Average", "Expected", BLANK(), "Actual", CALCULATE([Merchandise 3M Moving Average], 'dim_date'[month_start] = DATE(2018,9,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-10 Merchandise Sales", "Expected", BLANK(), "Actual", CALCULATE([Merchandise Sales], 'dim_date'[month_start] = DATE(2018,10,1)), "Tolerance", 1e-06),
+    ROW("Check", "2018-10 Merchandise MoM Growth", "Expected", BLANK(), "Actual", CALCULATE([Merchandise MoM Growth], 'dim_date'[month_start] = DATE(2018,10,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-10 Merchandise YoY Growth", "Expected", BLANK(), "Actual", CALCULATE([Merchandise YoY Growth], 'dim_date'[month_start] = DATE(2018,10,1)), "Tolerance", 1e-07),
+    ROW("Check", "2018-10 Merchandise 3M Moving Average", "Expected", BLANK(), "Actual", CALCULATE([Merchandise 3M Moving Average], 'dim_date'[month_start] = DATE(2018,10,1)), "Tolerance", 1e-06),
+    ROW("Check", "2016 annual YoY suppressed", "Expected", BLANK(), "Actual", CALCULATE([Merchandise Annual YoY Growth], 'dim_date'[year] = 2016), "Tolerance", 0),
+    ROW("Check", "2017 annual YoY suppressed", "Expected", BLANK(), "Actual", CALCULATE([Merchandise Annual YoY Growth], 'dim_date'[year] = 2017), "Tolerance", 0),
+    ROW("Check", "2018 annual YoY suppressed", "Expected", BLANK(), "Actual", CALCULATE([Merchandise Annual YoY Growth], 'dim_date'[year] = 2018), "Tolerance", 0),
+    ROW("Check", "Late review score", "Expected", 2.270490518727472, "Actual", CALCULATE([Average Review Score], 'fact_order'[delivery_group] = "Late"), "Tolerance", 1e-07),
+    ROW("Check", "On time review score", "Expected", 4.290386055923885, "Actual", CALCULATE([Average Review Score], 'fact_order'[delivery_group] = "On time"), "Tolerance", 1e-07),
+    ROW("Check", "Unknown delivery review score", "Expected", 4.5, "Actual", CALCULATE([Average Review Score], 'fact_order'[delivery_group] = "Unknown delivery"), "Tolerance", 1e-07),
+    ROW("Check", "Category health_beauty", "Expected", 1233131.72, "Actual", CALCULATE([Item Merchandise Sales], 'dim_product'[category_name] = "health_beauty"), "Tolerance", 1e-06),
+    ROW("Check", "Category watches_gifts", "Expected", 1166176.98, "Actual", CALCULATE([Item Merchandise Sales], 'dim_product'[category_name] = "watches_gifts"), "Tolerance", 1e-06)
+)
+RETURN ADDCOLUMNS(checks, "Status", IF(ISBLANK([Expected]), IF(ISBLANK([Actual]), "PASS", "FAIL"), IF(NOT ISBLANK([Actual]) && ABS([Actual]-[Expected]) <= [Tolerance], "PASS", "FAIL")))
+ORDER BY [Check]

@@ -1,0 +1,3189 @@
+{
+  "canvas": {
+    "width": 1440,
+    "height": 900
+  },
+  "pages": [
+    {
+      "id": "Executive",
+      "title": "Executive Overview",
+      "visible": true
+    },
+    {
+      "id": "Sales",
+      "title": "Sales and Revenue Analytics",
+      "visible": true
+    },
+    {
+      "id": "Customers",
+      "title": "Customer Intelligence and RFM",
+      "visible": true
+    },
+    {
+      "id": "Cohorts",
+      "title": "Cohort Retention",
+      "visible": true
+    },
+    {
+      "id": "Products",
+      "title": "Product and Category Analytics",
+      "visible": true
+    },
+    {
+      "id": "Logistics",
+      "title": "Logistics and Customer Satisfaction",
+      "visible": true
+    },
+    {
+      "id": "CategoryDetail",
+      "title": "Category Detail",
+      "visible": false
+    }
+  ],
+  "visuals": [
+    {
+      "page": "Executive",
+      "visual": "Brand",
+      "id": "fdece9fd402b879fdad6",
+      "type": "textbox",
+      "title": "RetailIQ.",
+      "x": 24,
+      "y": 23,
+      "width": 192,
+      "height": 44,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "BrandSubtitle",
+      "id": "43542d2de6b45135ce7c",
+      "type": "textbox",
+      "title": "Marketplace analytics",
+      "x": 24,
+      "y": 70,
+      "width": 192,
+      "height": 26,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "NavLabel",
+      "id": "a199044f73f4afc9165f",
+      "type": "textbox",
+      "title": "REPORTS",
+      "x": 24,
+      "y": 118,
+      "width": 192,
+      "height": 24,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "Heading",
+      "id": "16c1fe28ae031d49b71f",
+      "type": "textbox",
+      "title": "Executive Overview",
+      "x": 240,
+      "y": 23,
+      "width": 1176,
+      "height": 48,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "nav_Executive",
+      "id": "8355f0275a00c8d40f97",
+      "type": "actionButton",
+      "title": "Executive",
+      "x": 24,
+      "y": 152,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Executive"
+    },
+    {
+      "page": "Executive",
+      "visual": "nav_Sales",
+      "id": "c73f68e23aab59412e8b",
+      "type": "actionButton",
+      "title": "Sales",
+      "x": 24,
+      "y": 205,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Sales"
+    },
+    {
+      "page": "Executive",
+      "visual": "nav_Customers",
+      "id": "13e64db2f104adab20ef",
+      "type": "actionButton",
+      "title": "Customers",
+      "x": 24,
+      "y": 258,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Customers"
+    },
+    {
+      "page": "Executive",
+      "visual": "nav_Cohorts",
+      "id": "117560aae31c8e8c0deb",
+      "type": "actionButton",
+      "title": "Cohorts",
+      "x": 24,
+      "y": 311,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Cohorts"
+    },
+    {
+      "page": "Executive",
+      "visual": "nav_Products",
+      "id": "0a7e967524da45caa4bb",
+      "type": "actionButton",
+      "title": "Products",
+      "x": 24,
+      "y": 364,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Products"
+    },
+    {
+      "page": "Executive",
+      "visual": "nav_Logistics",
+      "id": "8072d5b767ab1838c6aa",
+      "type": "actionButton",
+      "title": "Logistics",
+      "x": 24,
+      "y": 417,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Logistics"
+    },
+    {
+      "page": "Executive",
+      "visual": "SidebarSource",
+      "id": "80b8c8c239ec1ab06360",
+      "type": "textbox",
+      "title": "Olist Marketplace\nBrazil | 2016–2018\nHistorical dataset",
+      "x": 24,
+      "y": 742,
+      "width": 192,
+      "height": 90,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "Scope",
+      "id": "7a6ce63188385e748cb0",
+      "type": "textbox",
+      "title": "Historical performance • all observed purchases • delivered merchandise value in BRL",
+      "x": 240,
+      "y": 81,
+      "width": 1176,
+      "height": 35,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "month",
+      "id": "042ccd385f2d059ebe1d",
+      "type": "slicer",
+      "title": "Purchase month",
+      "x": 240,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Year Month"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "state",
+      "id": "57ee148f9b2aed400570",
+      "type": "slicer",
+      "title": "Customer state",
+      "x": 544,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_customer",
+            "field": "customer_state",
+            "kind": "Column",
+            "label": "Customer State"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "sales",
+      "id": "65fe0de10ee755f1ecac",
+      "type": "card",
+      "title": "Delivered merchandise sales",
+      "x": 240,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Merchandise Sales",
+            "kind": "Measure",
+            "label": "Merchandise Sales"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "orders",
+      "id": "96926fb3b9d7badc6dc2",
+      "type": "card",
+      "title": "Delivered orders",
+      "x": 537,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Delivered Orders",
+            "kind": "Measure",
+            "label": "Delivered Orders"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "aov",
+      "id": "f70007238e08baa8a312",
+      "type": "card",
+      "title": "Merchandise AOV",
+      "x": 835,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Average Order Value",
+            "kind": "Measure",
+            "label": "Average Order Value"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "ontime",
+      "id": "0cda1ad16bf30bacc707",
+      "type": "card",
+      "title": "Eligible on-time deliveries",
+      "x": 1132,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "On Time Delivery Rate",
+            "kind": "Measure",
+            "label": "On Time Delivery Rate"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "trend",
+      "id": "86c9fc5d4ceeb3fe7be5",
+      "type": "lineChart",
+      "title": "Merchandise sales by purchase month",
+      "x": 240,
+      "y": 346,
+      "width": 760,
+      "height": 330,
+      "roles": {
+        "Category": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Month"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_order",
+            "field": "Merchandise Sales",
+            "kind": "Measure",
+            "label": "Merchandise Sales"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "fact_order",
+            "field": "Delivered Orders",
+            "kind": "Measure",
+            "label": "Delivered Orders"
+          },
+          {
+            "table": "fact_order",
+            "field": "Average Order Value",
+            "kind": "Measure",
+            "label": "Average Order Value"
+          }
+        ]
+      },
+      "sort": {
+        "field": "year_month",
+        "direction": "Ascending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "regions",
+      "id": "3b08bb8f293eef956cb1",
+      "type": "barChart",
+      "title": "Merchandise sales by state",
+      "x": 1014,
+      "y": 346,
+      "width": 402,
+      "height": 330,
+      "roles": {
+        "Category": [
+          {
+            "table": "dim_customer",
+            "field": "customer_state",
+            "kind": "Column",
+            "label": "State"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_order",
+            "field": "Merchandise Sales",
+            "kind": "Measure",
+            "label": "Merchandise Sales"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "fact_order",
+            "field": "Delivered Orders",
+            "kind": "Measure",
+            "label": "Delivered Orders"
+          },
+          {
+            "table": "fact_order",
+            "field": "On Time Delivery Rate",
+            "kind": "Measure",
+            "label": "On Time Delivery Rate"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Merchandise Sales",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Executive",
+      "visual": "summary",
+      "id": "a083adb9356d0cddb256",
+      "type": "tableEx",
+      "title": "Operational KPI summary",
+      "x": 240,
+      "y": 692,
+      "width": 1176,
+      "height": 154,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Placed Orders",
+            "kind": "Measure",
+            "label": "Placed Orders"
+          },
+          {
+            "table": "fact_order",
+            "field": "Purchasing Customers",
+            "kind": "Measure",
+            "label": "Purchasing Customers"
+          },
+          {
+            "table": "fact_order",
+            "field": "Repeat Purchase Rate",
+            "kind": "Measure",
+            "label": "Repeat Purchase Rate"
+          },
+          {
+            "table": "fact_order",
+            "field": "Cancellation Rate",
+            "kind": "Measure",
+            "label": "Cancellation Rate"
+          },
+          {
+            "table": "fact_order",
+            "field": "Average Delivery Days",
+            "kind": "Measure",
+            "label": "Average Delivery Days"
+          },
+          {
+            "table": "fact_order",
+            "field": "Average Review Score",
+            "kind": "Measure",
+            "label": "Average Review Score"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "Brand",
+      "id": "13ee8d95566b654503bb",
+      "type": "textbox",
+      "title": "RetailIQ.",
+      "x": 24,
+      "y": 23,
+      "width": 192,
+      "height": 44,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "BrandSubtitle",
+      "id": "db6cdb038a1d2ab6ba99",
+      "type": "textbox",
+      "title": "Marketplace analytics",
+      "x": 24,
+      "y": 70,
+      "width": 192,
+      "height": 26,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "NavLabel",
+      "id": "c7cd3b969e303a7e8d7d",
+      "type": "textbox",
+      "title": "REPORTS",
+      "x": 24,
+      "y": 118,
+      "width": 192,
+      "height": 24,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "Heading",
+      "id": "346d75f08bd62189648b",
+      "type": "textbox",
+      "title": "Sales and Revenue Analytics",
+      "x": 240,
+      "y": 23,
+      "width": 1176,
+      "height": 48,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "nav_Executive",
+      "id": "90846d7279c3e3a279a0",
+      "type": "actionButton",
+      "title": "Executive",
+      "x": 24,
+      "y": 152,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Executive"
+    },
+    {
+      "page": "Sales",
+      "visual": "nav_Sales",
+      "id": "014dbe2d7f8d6623504a",
+      "type": "actionButton",
+      "title": "Sales",
+      "x": 24,
+      "y": 205,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Sales"
+    },
+    {
+      "page": "Sales",
+      "visual": "nav_Customers",
+      "id": "73f123e2103837ba9b19",
+      "type": "actionButton",
+      "title": "Customers",
+      "x": 24,
+      "y": 258,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Customers"
+    },
+    {
+      "page": "Sales",
+      "visual": "nav_Cohorts",
+      "id": "f24e80737483cf1cdab3",
+      "type": "actionButton",
+      "title": "Cohorts",
+      "x": 24,
+      "y": 311,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Cohorts"
+    },
+    {
+      "page": "Sales",
+      "visual": "nav_Products",
+      "id": "713692235ff35088989a",
+      "type": "actionButton",
+      "title": "Products",
+      "x": 24,
+      "y": 364,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Products"
+    },
+    {
+      "page": "Sales",
+      "visual": "nav_Logistics",
+      "id": "0ae4bfd5b02ab16d8aa0",
+      "type": "actionButton",
+      "title": "Logistics",
+      "x": 24,
+      "y": 417,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Logistics"
+    },
+    {
+      "page": "Sales",
+      "visual": "SidebarSource",
+      "id": "43df5e51cabd1e390125",
+      "type": "textbox",
+      "title": "Olist Marketplace\nBrazil | 2016–2018\nHistorical dataset",
+      "x": 24,
+      "y": 742,
+      "width": 192,
+      "height": 90,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "Scope",
+      "id": "2520a9a23e85866d2d95",
+      "type": "textbox",
+      "title": "Merchandise and tender are distinct • growth only for comparable whole months",
+      "x": 240,
+      "y": 81,
+      "width": 1176,
+      "height": 35,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "month",
+      "id": "054648ae42506c499762",
+      "type": "slicer",
+      "title": "Purchase month",
+      "x": 240,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Year Month"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "state",
+      "id": "accb680a0d677d96889d",
+      "type": "slicer",
+      "title": "Customer state",
+      "x": 544,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_customer",
+            "field": "customer_state",
+            "kind": "Column",
+            "label": "Customer State"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "sales",
+      "id": "45be6c74034e5dc2c020",
+      "type": "card",
+      "title": "Merchandise sales",
+      "x": 240,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Merchandise Sales",
+            "kind": "Measure",
+            "label": "Merchandise Sales"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "freight",
+      "id": "e080092a143b8a76789f",
+      "type": "card",
+      "title": "Freight charged",
+      "x": 537,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Freight Charged",
+            "kind": "Measure",
+            "label": "Freight Charged"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "payments",
+      "id": "b7ad8a6066f565dd37af",
+      "type": "card",
+      "title": "Customer payments",
+      "x": 835,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Customer Payments",
+            "kind": "Measure",
+            "label": "Customer Payments"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "aov",
+      "id": "6b55f5f6b82114afb85b",
+      "type": "card",
+      "title": "Merchandise AOV",
+      "x": 1132,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Average Order Value",
+            "kind": "Measure",
+            "label": "Average Order Value"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "trend",
+      "id": "de1a2c5c82ea03a97fec",
+      "type": "lineChart",
+      "title": "Comparable monthly sales and 3-month moving average",
+      "x": 240,
+      "y": 346,
+      "width": 760,
+      "height": 295,
+      "roles": {
+        "Category": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Month"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_order",
+            "field": "Merchandise Sales",
+            "kind": "Measure",
+            "label": "Merchandise Sales"
+          },
+          {
+            "table": "fact_order",
+            "field": "Merchandise 3M Moving Average",
+            "kind": "Measure",
+            "label": "Merchandise 3M Moving Average"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "fact_order",
+            "field": "Delivered Orders",
+            "kind": "Measure",
+            "label": "Delivered Orders"
+          },
+          {
+            "table": "fact_order",
+            "field": "Average Order Value",
+            "kind": "Measure",
+            "label": "Average Order Value"
+          }
+        ]
+      },
+      "sort": {
+        "field": "year_month",
+        "direction": "Ascending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "payment",
+      "id": "d8b55995423e48de09ad",
+      "type": "barChart",
+      "title": "Tender value by payment method",
+      "x": 1014,
+      "y": 346,
+      "width": 402,
+      "height": 295,
+      "roles": {
+        "Category": [
+          {
+            "table": "fact_payment",
+            "field": "payment_type",
+            "kind": "Column",
+            "label": "Method"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_payment",
+            "field": "Tender Value",
+            "kind": "Measure",
+            "label": "Tender Value"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "fact_payment",
+            "field": "Orders Using Method",
+            "kind": "Measure",
+            "label": "Orders Using Method"
+          },
+          {
+            "table": "fact_payment",
+            "field": "Payment Method Share",
+            "kind": "Measure",
+            "label": "Payment Method Share"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Tender Value",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "growth",
+      "id": "776f811b258fd4924d87",
+      "type": "lineChart",
+      "title": "Comparable monthly growth (MoM / YoY)",
+      "x": 240,
+      "y": 657,
+      "width": 760,
+      "height": 189,
+      "roles": {
+        "Category": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Month"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_order",
+            "field": "Merchandise MoM Growth",
+            "kind": "Measure",
+            "label": "Merchandise MoM Growth"
+          },
+          {
+            "table": "fact_order",
+            "field": "Merchandise YoY Growth",
+            "kind": "Measure",
+            "label": "Merchandise YoY Growth"
+          }
+        ]
+      },
+      "sort": {
+        "field": "year_month",
+        "direction": "Ascending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Sales",
+      "visual": "payment_table",
+      "id": "981d83390779bdaafd7b",
+      "type": "tableEx",
+      "title": "Tender breakdown",
+      "x": 1014,
+      "y": 657,
+      "width": 402,
+      "height": 189,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_payment",
+            "field": "payment_type",
+            "kind": "Column",
+            "label": "Method"
+          },
+          {
+            "table": "fact_payment",
+            "field": "Tender Value",
+            "kind": "Measure",
+            "label": "Tender Value"
+          },
+          {
+            "table": "fact_payment",
+            "field": "Payment Method Share",
+            "kind": "Measure",
+            "label": "Payment Method Share"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Tender Value",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "Brand",
+      "id": "0766a552815719f590ff",
+      "type": "textbox",
+      "title": "RetailIQ.",
+      "x": 24,
+      "y": 23,
+      "width": 192,
+      "height": 44,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "BrandSubtitle",
+      "id": "35fc51c686205c436191",
+      "type": "textbox",
+      "title": "Marketplace analytics",
+      "x": 24,
+      "y": 70,
+      "width": 192,
+      "height": 26,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "NavLabel",
+      "id": "8d9d47b192623e9ae4a2",
+      "type": "textbox",
+      "title": "REPORTS",
+      "x": 24,
+      "y": 118,
+      "width": 192,
+      "height": 24,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "Heading",
+      "id": "df62ab0f3effc04ce75f",
+      "type": "textbox",
+      "title": "Customer Intelligence and RFM",
+      "x": 240,
+      "y": 23,
+      "width": 1176,
+      "height": 48,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "nav_Executive",
+      "id": "cc669e11955662eaf2a3",
+      "type": "actionButton",
+      "title": "Executive",
+      "x": 24,
+      "y": 152,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Executive"
+    },
+    {
+      "page": "Customers",
+      "visual": "nav_Sales",
+      "id": "e44a98b1ca067750263c",
+      "type": "actionButton",
+      "title": "Sales",
+      "x": 24,
+      "y": 205,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Sales"
+    },
+    {
+      "page": "Customers",
+      "visual": "nav_Customers",
+      "id": "c0620c3bfc09b9e9ff7d",
+      "type": "actionButton",
+      "title": "Customers",
+      "x": 24,
+      "y": 258,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Customers"
+    },
+    {
+      "page": "Customers",
+      "visual": "nav_Cohorts",
+      "id": "13be42620bd16f479a39",
+      "type": "actionButton",
+      "title": "Cohorts",
+      "x": 24,
+      "y": 311,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Cohorts"
+    },
+    {
+      "page": "Customers",
+      "visual": "nav_Products",
+      "id": "b485aa2012e3817c9bc7",
+      "type": "actionButton",
+      "title": "Products",
+      "x": 24,
+      "y": 364,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Products"
+    },
+    {
+      "page": "Customers",
+      "visual": "nav_Logistics",
+      "id": "2545f8a9b46b541c0ac9",
+      "type": "actionButton",
+      "title": "Logistics",
+      "x": 24,
+      "y": 417,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Logistics"
+    },
+    {
+      "page": "Customers",
+      "visual": "SidebarSource",
+      "id": "71dacb872001cdf9ed55",
+      "type": "textbox",
+      "title": "Olist Marketplace\nBrazil | 2016–2018\nHistorical dataset",
+      "x": 24,
+      "y": 742,
+      "width": 192,
+      "height": 90,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "Scope",
+      "id": "b2eb85291e47dfe820ec",
+      "type": "textbox",
+      "title": "Transactional KPIs follow purchase/state filters • RFM snapshot fixed at 01 Sep 2018",
+      "x": 240,
+      "y": 81,
+      "width": 1176,
+      "height": 35,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "month",
+      "id": "88f9056f4fdb29a7bc9b",
+      "type": "slicer",
+      "title": "Purchase month",
+      "x": 240,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Year Month"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "state",
+      "id": "52fbe1188376f3ad0616",
+      "type": "slicer",
+      "title": "Customer state",
+      "x": 544,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_customer",
+            "field": "customer_state",
+            "kind": "Column",
+            "label": "Customer State"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "segment",
+      "id": "73b135e6fc9dd38b21b2",
+      "type": "slicer",
+      "title": "RFM segment (snapshot only)",
+      "x": 848,
+      "y": 131,
+      "width": 277,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "rfm_snapshot",
+            "field": "segment",
+            "kind": "Column",
+            "label": "RFM segment"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "customers",
+      "id": "2ffff299327c2b373331",
+      "type": "card",
+      "title": "Purchasing customers",
+      "x": 240,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Purchasing Customers",
+            "kind": "Measure",
+            "label": "Purchasing Customers"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "repeat",
+      "id": "abdfb6f64ded936d1d34",
+      "type": "card",
+      "title": "Repeat customers",
+      "x": 537,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Repeat Customers",
+            "kind": "Measure",
+            "label": "Repeat Customers"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "repeat_rate",
+      "id": "a30d4f424f0e69bff206",
+      "type": "card",
+      "title": "Repeat purchase rate",
+      "x": 835,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Repeat Purchase Rate",
+            "kind": "Measure",
+            "label": "Repeat Purchase Rate"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "new",
+      "id": "26c298bfe347c9c2dd8c",
+      "type": "card",
+      "title": "New observed customers",
+      "x": 1132,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "New Customers",
+            "kind": "Measure",
+            "label": "New Customers"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "newtrend",
+      "id": "6b0d7af797a5f482f01d",
+      "type": "lineChart",
+      "title": "New customers by purchase month",
+      "x": 240,
+      "y": 346,
+      "width": 672,
+      "height": 300,
+      "roles": {
+        "Category": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Month"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_order",
+            "field": "New Customers",
+            "kind": "Measure",
+            "label": "New Customers"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "fact_order",
+            "field": "Purchasing Customers",
+            "kind": "Measure",
+            "label": "Purchasing Customers"
+          },
+          {
+            "table": "fact_order",
+            "field": "Repeat Customers",
+            "kind": "Measure",
+            "label": "Repeat Customers"
+          }
+        ]
+      },
+      "sort": {
+        "field": "year_month",
+        "direction": "Ascending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "rfm",
+      "id": "b6825e22152b958fbd6c",
+      "type": "barChart",
+      "title": "RFM customers by segment (fixed snapshot)",
+      "x": 926,
+      "y": 346,
+      "width": 490,
+      "height": 300,
+      "roles": {
+        "Category": [
+          {
+            "table": "rfm_snapshot",
+            "field": "segment",
+            "kind": "Column",
+            "label": "RFM segment"
+          }
+        ],
+        "Y": [
+          {
+            "table": "rfm_snapshot",
+            "field": "RFM Customers",
+            "kind": "Measure",
+            "label": "RFM Customers"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "rfm_snapshot",
+            "field": "RFM Mean Recency",
+            "kind": "Measure",
+            "label": "RFM Mean Recency"
+          },
+          {
+            "table": "rfm_snapshot",
+            "field": "RFM Merchandise",
+            "kind": "Measure",
+            "label": "RFM Merchandise"
+          }
+        ]
+      },
+      "sort": {
+        "field": "RFM Customers",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Customers",
+      "visual": "rfmtable",
+      "id": "e91e151d60e8e33f704a",
+      "type": "tableEx",
+      "title": "RFM snapshot detail — not filtered by transaction date or state",
+      "x": 240,
+      "y": 662,
+      "width": 1176,
+      "height": 184,
+      "roles": {
+        "Values": [
+          {
+            "table": "rfm_snapshot",
+            "field": "segment",
+            "kind": "Column",
+            "label": "RFM segment"
+          },
+          {
+            "table": "rfm_snapshot",
+            "field": "RFM Customers",
+            "kind": "Measure",
+            "label": "RFM Customers"
+          },
+          {
+            "table": "rfm_snapshot",
+            "field": "RFM Delivered Orders",
+            "kind": "Measure",
+            "label": "RFM Delivered Orders"
+          },
+          {
+            "table": "rfm_snapshot",
+            "field": "RFM Merchandise",
+            "kind": "Measure",
+            "label": "RFM Merchandise"
+          },
+          {
+            "table": "rfm_snapshot",
+            "field": "RFM Mean Recency",
+            "kind": "Measure",
+            "label": "RFM Mean Recency"
+          }
+        ]
+      },
+      "sort": {
+        "field": "RFM Customers",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "Brand",
+      "id": "405b3a753bd5e4a15f5f",
+      "type": "textbox",
+      "title": "RetailIQ.",
+      "x": 24,
+      "y": 23,
+      "width": 192,
+      "height": 44,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "BrandSubtitle",
+      "id": "4627027a412fb68ed43c",
+      "type": "textbox",
+      "title": "Marketplace analytics",
+      "x": 24,
+      "y": 70,
+      "width": 192,
+      "height": 26,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "NavLabel",
+      "id": "838552af7200386b01ef",
+      "type": "textbox",
+      "title": "REPORTS",
+      "x": 24,
+      "y": 118,
+      "width": 192,
+      "height": 24,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "Heading",
+      "id": "6e1e184a0f85dfecc320",
+      "type": "textbox",
+      "title": "Cohort Retention",
+      "x": 240,
+      "y": 23,
+      "width": 1176,
+      "height": 48,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "nav_Executive",
+      "id": "aed0de230904670fa4e3",
+      "type": "actionButton",
+      "title": "Executive",
+      "x": 24,
+      "y": 152,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": "Executive"
+    },
+    {
+      "page": "Cohorts",
+      "visual": "nav_Sales",
+      "id": "5c74a1bd489d0ba7313e",
+      "type": "actionButton",
+      "title": "Sales",
+      "x": 24,
+      "y": 205,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": "Sales"
+    },
+    {
+      "page": "Cohorts",
+      "visual": "nav_Customers",
+      "id": "77848809d21d73037792",
+      "type": "actionButton",
+      "title": "Customers",
+      "x": 24,
+      "y": 258,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": "Customers"
+    },
+    {
+      "page": "Cohorts",
+      "visual": "nav_Cohorts",
+      "id": "75e1eb44b816e88a3b1b",
+      "type": "actionButton",
+      "title": "Cohorts",
+      "x": 24,
+      "y": 311,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": "Cohorts"
+    },
+    {
+      "page": "Cohorts",
+      "visual": "nav_Products",
+      "id": "293e9cf23156d7bd07d3",
+      "type": "actionButton",
+      "title": "Products",
+      "x": 24,
+      "y": 364,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": "Products"
+    },
+    {
+      "page": "Cohorts",
+      "visual": "nav_Logistics",
+      "id": "4d49bec3dd44126c861f",
+      "type": "actionButton",
+      "title": "Logistics",
+      "x": 24,
+      "y": 417,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": "Logistics"
+    },
+    {
+      "page": "Cohorts",
+      "visual": "SidebarSource",
+      "id": "fb8cb0ef875d94745074",
+      "type": "textbox",
+      "title": "Olist Marketplace\nBrazil | 2016–2018\nHistorical dataset",
+      "x": 24,
+      "y": 742,
+      "width": 192,
+      "height": 90,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "Scope",
+      "id": "c4913832de81cd5ed5b5",
+      "type": "textbox",
+      "title": "Weighted repeat purchase retention • comparable acquisition cohorts • blank = unobserved",
+      "x": 240,
+      "y": 81,
+      "width": 1176,
+      "height": 35,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "cohort_slicer",
+      "id": "db8e3eb93b87617329df",
+      "type": "slicer",
+      "title": "First observed purchase month",
+      "x": 240,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "cohort_retention",
+            "field": "first_month",
+            "kind": "Column",
+            "label": "First purchase month"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "offset_slicer",
+      "id": "00c711113644867a4ef8",
+      "type": "slicer",
+      "title": "Months since first purchase",
+      "x": 544,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "cohort_retention",
+            "field": "offset_month",
+            "kind": "Column",
+            "label": "Month offset"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "note",
+      "id": "0dfe28923ef533e1f4be",
+      "type": "textbox",
+      "title": "Select one offset for the three KPI cards. Month zero is 100% by definition.",
+      "x": 848,
+      "y": 142,
+      "width": 568,
+      "height": 50,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "eligible",
+      "id": "fe72022886eba11daed7",
+      "type": "card",
+      "title": "Eligible original cohort customers",
+      "x": 240,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "cohort_retention",
+            "field": "Cohort Eligible Customers",
+            "kind": "Measure",
+            "label": "Cohort Eligible Customers"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "active",
+      "id": "f528c38d9ae183257a97",
+      "type": "card",
+      "title": "Active cohort customers",
+      "x": 537,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "cohort_retention",
+            "field": "Cohort Active Customers",
+            "kind": "Measure",
+            "label": "Cohort Active Customers"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "retention",
+      "id": "5217b38bcbcff7813178",
+      "type": "card",
+      "title": "Weighted cohort retention",
+      "x": 835,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "cohort_retention",
+            "field": "Cohort Retention Rate",
+            "kind": "Measure",
+            "label": "Cohort Retention Rate"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "matrix",
+      "id": "4efa026e3f8f01440bce",
+      "type": "pivotTable",
+      "title": "Retention matrix by acquisition month × month offset",
+      "x": 240,
+      "y": 346,
+      "width": 760,
+      "height": 500,
+      "roles": {
+        "Rows": [
+          {
+            "table": "cohort_retention",
+            "field": "first_month",
+            "kind": "Column",
+            "label": "First purchase month"
+          }
+        ],
+        "Columns": [
+          {
+            "table": "cohort_retention",
+            "field": "offset_month",
+            "kind": "Column",
+            "label": "Month offset"
+          }
+        ],
+        "Values": [
+          {
+            "table": "cohort_retention",
+            "field": "Cohort Retention Rate",
+            "kind": "Measure",
+            "label": "Cohort Retention Rate"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "retention_curve",
+      "id": "bed09fa3bac1c3a670aa",
+      "type": "lineChart",
+      "title": "Weighted retention curve (months 1–12)",
+      "x": 1014,
+      "y": 346,
+      "width": 402,
+      "height": 300,
+      "roles": {
+        "Category": [
+          {
+            "table": "cohort_retention",
+            "field": "offset_month",
+            "kind": "Column",
+            "label": "Month offset"
+          }
+        ],
+        "Y": [
+          {
+            "table": "cohort_retention",
+            "field": "Cohort Retention Rate",
+            "kind": "Measure",
+            "label": "Cohort Retention Rate"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "cohort_retention",
+            "field": "Cohort Active Customers",
+            "kind": "Measure",
+            "label": "Cohort Active Customers"
+          },
+          {
+            "table": "cohort_retention",
+            "field": "Cohort Eligible Customers",
+            "kind": "Measure",
+            "label": "Cohort Eligible Customers"
+          }
+        ]
+      },
+      "sort": {
+        "field": "offset_month",
+        "direction": "Ascending"
+      },
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Cohorts",
+      "visual": "cohort_note",
+      "id": "ee2ee271cde7fc147e10",
+      "type": "textbox",
+      "title": "Cohorts must be observed long enough to reach the offset. Different denominators at each offset; do not add percentages across months.",
+      "x": 1014,
+      "y": 662,
+      "width": 402,
+      "height": 120,
+      "roles": {},
+      "sort": null,
+      "scope": "cohort",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "Brand",
+      "id": "20370b654f0026bc0fb6",
+      "type": "textbox",
+      "title": "RetailIQ.",
+      "x": 24,
+      "y": 23,
+      "width": 192,
+      "height": 44,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "BrandSubtitle",
+      "id": "2d40ab921bb269a8a61f",
+      "type": "textbox",
+      "title": "Marketplace analytics",
+      "x": 24,
+      "y": 70,
+      "width": 192,
+      "height": 26,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "NavLabel",
+      "id": "db33c23bc99359140994",
+      "type": "textbox",
+      "title": "REPORTS",
+      "x": 24,
+      "y": 118,
+      "width": 192,
+      "height": 24,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "Heading",
+      "id": "c07fd44bb247036ed878",
+      "type": "textbox",
+      "title": "Product and Category Analytics",
+      "x": 240,
+      "y": 23,
+      "width": 1176,
+      "height": 48,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "nav_Executive",
+      "id": "4709986f63052f0f9fa3",
+      "type": "actionButton",
+      "title": "Executive",
+      "x": 24,
+      "y": 152,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Executive"
+    },
+    {
+      "page": "Products",
+      "visual": "nav_Sales",
+      "id": "545c89b8e5d29cd90e3a",
+      "type": "actionButton",
+      "title": "Sales",
+      "x": 24,
+      "y": 205,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Sales"
+    },
+    {
+      "page": "Products",
+      "visual": "nav_Customers",
+      "id": "dbc83a179c0a75d9c628",
+      "type": "actionButton",
+      "title": "Customers",
+      "x": 24,
+      "y": 258,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Customers"
+    },
+    {
+      "page": "Products",
+      "visual": "nav_Cohorts",
+      "id": "bfd7608e9ea7db9cd8f1",
+      "type": "actionButton",
+      "title": "Cohorts",
+      "x": 24,
+      "y": 311,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Cohorts"
+    },
+    {
+      "page": "Products",
+      "visual": "nav_Products",
+      "id": "4f53804eecd90c4abf21",
+      "type": "actionButton",
+      "title": "Products",
+      "x": 24,
+      "y": 364,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Products"
+    },
+    {
+      "page": "Products",
+      "visual": "nav_Logistics",
+      "id": "9a9a9718abefe40c074e",
+      "type": "actionButton",
+      "title": "Logistics",
+      "x": 24,
+      "y": 417,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Logistics"
+    },
+    {
+      "page": "Products",
+      "visual": "SidebarSource",
+      "id": "1462cafb4fdabd530979",
+      "type": "textbox",
+      "title": "Olist Marketplace\nBrazil | 2016–2018\nHistorical dataset",
+      "x": 24,
+      "y": 742,
+      "width": 192,
+      "height": 90,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "Scope",
+      "id": "21912f67d82b79d9b5ed",
+      "type": "textbox",
+      "title": "Delivered item-grain sales • category and seller filters apply to item measures",
+      "x": 240,
+      "y": 81,
+      "width": 1176,
+      "height": 35,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "month",
+      "id": "35cc05eaf8be4c513246",
+      "type": "slicer",
+      "title": "Purchase month",
+      "x": 240,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Year Month"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "state",
+      "id": "aadec4391c48af594731",
+      "type": "slicer",
+      "title": "Customer state",
+      "x": 544,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_customer",
+            "field": "customer_state",
+            "kind": "Column",
+            "label": "Customer State"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "category",
+      "id": "b8a61faee61139c7bdb2",
+      "type": "slicer",
+      "title": "Product category",
+      "x": 848,
+      "y": 131,
+      "width": 277,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_product",
+            "field": "category_name",
+            "kind": "Column",
+            "label": "Category"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "items",
+      "id": "d5472fcd0ad9600ad6ca",
+      "type": "card",
+      "title": "Delivered items",
+      "x": 240,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_item",
+            "field": "Delivered Items",
+            "kind": "Measure",
+            "label": "Delivered Items"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "sales",
+      "id": "4c581d3b296d3139e14f",
+      "type": "card",
+      "title": "Item merchandise sales",
+      "x": 537,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_item",
+            "field": "Item Merchandise Sales",
+            "kind": "Measure",
+            "label": "Item Merchandise Sales"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "freight",
+      "id": "a6b8782a8548eaa0fd7b",
+      "type": "card",
+      "title": "Item freight charged",
+      "x": 835,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_item",
+            "field": "Item Freight Charged",
+            "kind": "Measure",
+            "label": "Item Freight Charged"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "orders",
+      "id": "04db60e615cbc1c85e04",
+      "type": "card",
+      "title": "Distinct item orders",
+      "x": 1132,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_item",
+            "field": "Item Distinct Orders",
+            "kind": "Measure",
+            "label": "Item Distinct Orders"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "category_chart",
+      "id": "0d4f6fa97e1ec429089c",
+      "type": "barChart",
+      "title": "Categories ranked by merchandise sales",
+      "x": 240,
+      "y": 346,
+      "width": 718,
+      "height": 500,
+      "roles": {
+        "Category": [
+          {
+            "table": "dim_product",
+            "field": "category_name",
+            "kind": "Column",
+            "label": "Category"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_item",
+            "field": "Item Merchandise Sales",
+            "kind": "Measure",
+            "label": "Item Merchandise Sales"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "fact_item",
+            "field": "Item Distinct Orders",
+            "kind": "Measure",
+            "label": "Item Distinct Orders"
+          },
+          {
+            "table": "fact_item",
+            "field": "Category Share",
+            "kind": "Measure",
+            "label": "Category Share"
+          },
+          {
+            "table": "fact_item",
+            "field": "Category Cumulative Share",
+            "kind": "Measure",
+            "label": "Category Cumulative Share"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Item Merchandise Sales",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Products",
+      "visual": "pareto",
+      "id": "3ba3328c4034f1a6834a",
+      "type": "tableEx",
+      "title": "Category rank and cumulative sales share",
+      "x": 972,
+      "y": 346,
+      "width": 444,
+      "height": 500,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_product",
+            "field": "category_name",
+            "kind": "Column",
+            "label": "Category"
+          },
+          {
+            "table": "fact_item",
+            "field": "Item Merchandise Sales",
+            "kind": "Measure",
+            "label": "Item Merchandise Sales"
+          },
+          {
+            "table": "fact_item",
+            "field": "Category Rank",
+            "kind": "Measure",
+            "label": "Category Rank"
+          },
+          {
+            "table": "fact_item",
+            "field": "Category Share",
+            "kind": "Measure",
+            "label": "Category Share"
+          },
+          {
+            "table": "fact_item",
+            "field": "Category Cumulative Share",
+            "kind": "Measure",
+            "label": "Category Cumulative Share"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Item Merchandise Sales",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "Brand",
+      "id": "e709c2d0f49c7dc2cd82",
+      "type": "textbox",
+      "title": "RetailIQ.",
+      "x": 24,
+      "y": 23,
+      "width": 192,
+      "height": 44,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "BrandSubtitle",
+      "id": "1b8742cf7c97d6fd7ea1",
+      "type": "textbox",
+      "title": "Marketplace analytics",
+      "x": 24,
+      "y": 70,
+      "width": 192,
+      "height": 26,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "NavLabel",
+      "id": "01ff0c5054b39bb01111",
+      "type": "textbox",
+      "title": "REPORTS",
+      "x": 24,
+      "y": 118,
+      "width": 192,
+      "height": 24,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "Heading",
+      "id": "e3633fc45da6df482cb4",
+      "type": "textbox",
+      "title": "Logistics and Customer Satisfaction",
+      "x": 240,
+      "y": 23,
+      "width": 1176,
+      "height": 48,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "nav_Executive",
+      "id": "43f1afeca463e7987a04",
+      "type": "actionButton",
+      "title": "Executive",
+      "x": 24,
+      "y": 152,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Executive"
+    },
+    {
+      "page": "Logistics",
+      "visual": "nav_Sales",
+      "id": "6439c8cb7c0380a8f3f9",
+      "type": "actionButton",
+      "title": "Sales",
+      "x": 24,
+      "y": 205,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Sales"
+    },
+    {
+      "page": "Logistics",
+      "visual": "nav_Customers",
+      "id": "81924c707d7a4dc88ca3",
+      "type": "actionButton",
+      "title": "Customers",
+      "x": 24,
+      "y": 258,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Customers"
+    },
+    {
+      "page": "Logistics",
+      "visual": "nav_Cohorts",
+      "id": "3ceb24b04d7e247c0419",
+      "type": "actionButton",
+      "title": "Cohorts",
+      "x": 24,
+      "y": 311,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Cohorts"
+    },
+    {
+      "page": "Logistics",
+      "visual": "nav_Products",
+      "id": "d424a66f95862494120e",
+      "type": "actionButton",
+      "title": "Products",
+      "x": 24,
+      "y": 364,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Products"
+    },
+    {
+      "page": "Logistics",
+      "visual": "nav_Logistics",
+      "id": "374a4ff3d58a0427c11d",
+      "type": "actionButton",
+      "title": "Logistics",
+      "x": 24,
+      "y": 417,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": "Logistics"
+    },
+    {
+      "page": "Logistics",
+      "visual": "SidebarSource",
+      "id": "ddd824d271c175313b9e",
+      "type": "textbox",
+      "title": "Olist Marketplace\nBrazil | 2016–2018\nHistorical dataset",
+      "x": 24,
+      "y": 742,
+      "width": 192,
+      "height": 90,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "Scope",
+      "id": "b96e9a776383c27ba072",
+      "type": "textbox",
+      "title": "Delivered order-grain metrics • review association does not imply causation",
+      "x": 240,
+      "y": 81,
+      "width": 1176,
+      "height": 35,
+      "roles": {},
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "month",
+      "id": "acad53c8dcdf4839a67b",
+      "type": "slicer",
+      "title": "Purchase month",
+      "x": 240,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Year Month"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "state",
+      "id": "273067fa77a4d4816344",
+      "type": "slicer",
+      "title": "Customer state",
+      "x": 544,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_customer",
+            "field": "customer_state",
+            "kind": "Column",
+            "label": "Customer State"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "ontime",
+      "id": "b5c792e07106f9765ba0",
+      "type": "card",
+      "title": "On-time delivery rate",
+      "x": 240,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "On Time Delivery Rate",
+            "kind": "Measure",
+            "label": "On Time Delivery Rate"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "late",
+      "id": "f7bab5dd54a2e81b1a8d",
+      "type": "card",
+      "title": "Late delivered orders",
+      "x": 537,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Late Orders",
+            "kind": "Measure",
+            "label": "Late Orders"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "days",
+      "id": "4898e9814912ab5460f3",
+      "type": "card",
+      "title": "Mean delivery days",
+      "x": 835,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Average Delivery Days",
+            "kind": "Measure",
+            "label": "Average Delivery Days"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "rating",
+      "id": "1b12497ccd8be6973379",
+      "type": "card",
+      "title": "Mean review score",
+      "x": 1132,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_order",
+            "field": "Average Review Score",
+            "kind": "Measure",
+            "label": "Average Review Score"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "rating_chart",
+      "id": "c36753396c2ab152dd66",
+      "type": "columnChart",
+      "title": "Review score by delivery group",
+      "x": 240,
+      "y": 346,
+      "width": 583,
+      "height": 300,
+      "roles": {
+        "Category": [
+          {
+            "table": "fact_order",
+            "field": "delivery_group",
+            "kind": "Column",
+            "label": "Delivery group"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_order",
+            "field": "Average Review Score",
+            "kind": "Measure",
+            "label": "Average Review Score"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "fact_order",
+            "field": "Reviewed Orders",
+            "kind": "Measure",
+            "label": "Reviewed Orders"
+          },
+          {
+            "table": "fact_order",
+            "field": "Low Review Rate",
+            "kind": "Measure",
+            "label": "Low Review Rate"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Average Review Score",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "duration",
+      "id": "b5ced79bd33091f435ff",
+      "type": "columnChart",
+      "title": "Mean delivery duration by group",
+      "x": 836,
+      "y": 346,
+      "width": 580,
+      "height": 300,
+      "roles": {
+        "Category": [
+          {
+            "table": "fact_order",
+            "field": "delivery_group",
+            "kind": "Column",
+            "label": "Delivery group"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_order",
+            "field": "Average Delivery Days",
+            "kind": "Measure",
+            "label": "Average Delivery Days"
+          }
+        ],
+        "Tooltips": [
+          {
+            "table": "fact_order",
+            "field": "Delivery Duration Eligible Orders",
+            "kind": "Measure",
+            "label": "Delivery Duration Eligible Orders"
+          },
+          {
+            "table": "fact_order",
+            "field": "Delivered Orders",
+            "kind": "Measure",
+            "label": "Delivered Orders"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Average Delivery Days",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "Logistics",
+      "visual": "by_state",
+      "id": "58072f2a869e61e293ff",
+      "type": "tableEx",
+      "title": "Delivery and satisfaction by customer state",
+      "x": 240,
+      "y": 662,
+      "width": 1176,
+      "height": 184,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_customer",
+            "field": "customer_state",
+            "kind": "Column",
+            "label": "State"
+          },
+          {
+            "table": "fact_order",
+            "field": "Delivered Orders",
+            "kind": "Measure",
+            "label": "Delivered Orders"
+          },
+          {
+            "table": "fact_order",
+            "field": "On Time Delivery Rate",
+            "kind": "Measure",
+            "label": "On Time Delivery Rate"
+          },
+          {
+            "table": "fact_order",
+            "field": "Average Delivery Days",
+            "kind": "Measure",
+            "label": "Average Delivery Days"
+          },
+          {
+            "table": "fact_order",
+            "field": "Average Review Score",
+            "kind": "Measure",
+            "label": "Average Review Score"
+          },
+          {
+            "table": "fact_order",
+            "field": "Low Review Rate",
+            "kind": "Measure",
+            "label": "Low Review Rate"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Delivered Orders",
+        "direction": "Descending"
+      },
+      "scope": "transaction",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "Brand",
+      "id": "763840b104294f84a2f4",
+      "type": "textbox",
+      "title": "RetailIQ.",
+      "x": 24,
+      "y": 23,
+      "width": 192,
+      "height": 44,
+      "roles": {},
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "BrandSubtitle",
+      "id": "d9f2e0afc2f8cde20b92",
+      "type": "textbox",
+      "title": "Marketplace analytics",
+      "x": 24,
+      "y": 70,
+      "width": 192,
+      "height": 26,
+      "roles": {},
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "NavLabel",
+      "id": "d5a08c64f5609c388ed9",
+      "type": "textbox",
+      "title": "REPORTS",
+      "x": 24,
+      "y": 118,
+      "width": 192,
+      "height": 24,
+      "roles": {},
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "Heading",
+      "id": "c2a741e2b41633c1c62c",
+      "type": "textbox",
+      "title": "Category Detail",
+      "x": 240,
+      "y": 23,
+      "width": 1176,
+      "height": 48,
+      "roles": {},
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "back",
+      "id": "8d9a82f529316f3e54af",
+      "type": "actionButton",
+      "title": "Back to products",
+      "x": 24,
+      "y": 152,
+      "width": 192,
+      "height": 43,
+      "roles": {},
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": "Back"
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "SidebarSource",
+      "id": "93636ea0cd250b5f8a71",
+      "type": "textbox",
+      "title": "Olist Marketplace\nBrazil | 2016–2018\nHistorical dataset",
+      "x": 24,
+      "y": 742,
+      "width": 192,
+      "height": 90,
+      "roles": {},
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "Scope",
+      "id": "74af50b7444cc60ee057",
+      "type": "textbox",
+      "title": "Drillthrough from the Products category visual • delivered item grain",
+      "x": 240,
+      "y": 81,
+      "width": 1176,
+      "height": 35,
+      "roles": {},
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "month",
+      "id": "3ec913d9e0f882b53f39",
+      "type": "slicer",
+      "title": "Purchase month",
+      "x": 240,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Year Month"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "state",
+      "id": "3da491f7622d5cfbcf69",
+      "type": "slicer",
+      "title": "Customer state",
+      "x": 544,
+      "y": 131,
+      "width": 291,
+      "height": 67,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_customer",
+            "field": "customer_state",
+            "kind": "Column",
+            "label": "Customer State"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "sales",
+      "id": "2d0704ad6ec9f2082a01",
+      "type": "card",
+      "title": "Item merchandise sales",
+      "x": 240,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_item",
+            "field": "Item Merchandise Sales",
+            "kind": "Measure",
+            "label": "Item Merchandise Sales"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "items",
+      "id": "7674b58a462cb27ee5d4",
+      "type": "card",
+      "title": "Delivered items",
+      "x": 537,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_item",
+            "field": "Delivered Items",
+            "kind": "Measure",
+            "label": "Delivered Items"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "orders",
+      "id": "8e01a9962d96df29f437",
+      "type": "card",
+      "title": "Distinct item orders",
+      "x": 835,
+      "y": 214,
+      "width": 284,
+      "height": 112,
+      "roles": {
+        "Values": [
+          {
+            "table": "fact_item",
+            "field": "Item Distinct Orders",
+            "kind": "Measure",
+            "label": "Item Distinct Orders"
+          }
+        ]
+      },
+      "sort": null,
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "trend",
+      "id": "c8456ebefa768efc3afb",
+      "type": "lineChart",
+      "title": "Selected category sales by month",
+      "x": 240,
+      "y": 346,
+      "width": 1176,
+      "height": 245,
+      "roles": {
+        "Category": [
+          {
+            "table": "dim_date",
+            "field": "year_month",
+            "kind": "Column",
+            "label": "Month"
+          }
+        ],
+        "Y": [
+          {
+            "table": "fact_item",
+            "field": "Item Merchandise Sales",
+            "kind": "Measure",
+            "label": "Item Merchandise Sales"
+          }
+        ]
+      },
+      "sort": {
+        "field": "year_month",
+        "direction": "Ascending"
+      },
+      "scope": "detail",
+      "navigation_target": null
+    },
+    {
+      "page": "CategoryDetail",
+      "visual": "products",
+      "id": "7399650d37bdf6af9add",
+      "type": "tableEx",
+      "title": "Product detail",
+      "x": 240,
+      "y": 607,
+      "width": 1176,
+      "height": 239,
+      "roles": {
+        "Values": [
+          {
+            "table": "dim_product",
+            "field": "product_id",
+            "kind": "Column",
+            "label": "Product ID"
+          },
+          {
+            "table": "dim_product",
+            "field": "category_name",
+            "kind": "Column",
+            "label": "Category"
+          },
+          {
+            "table": "fact_item",
+            "field": "Delivered Items",
+            "kind": "Measure",
+            "label": "Delivered Items"
+          },
+          {
+            "table": "fact_item",
+            "field": "Item Merchandise Sales",
+            "kind": "Measure",
+            "label": "Item Merchandise Sales"
+          },
+          {
+            "table": "fact_item",
+            "field": "Item Distinct Orders",
+            "kind": "Measure",
+            "label": "Item Distinct Orders"
+          }
+        ]
+      },
+      "sort": {
+        "field": "Item Merchandise Sales",
+        "direction": "Descending"
+      },
+      "scope": "detail",
+      "navigation_target": null
+    }
+  ]
+}

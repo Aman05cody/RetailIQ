@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "files": 315,
+  "matches": 0,
+  "prohibited_data_files": 0,
+  "limitation": "Pattern-based scan; not exhaustive."
+}

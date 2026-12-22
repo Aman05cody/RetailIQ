@@ -1,0 +1,7 @@
+{
+  "status": "PASS",
+  "embedded_aggregate_tables": 8,
+  "rows": 693,
+  "source": "fresh PostgreSQL SQL output",
+  "scope": "embedded JSON and browser aggregate source values; not native DAX"
+}

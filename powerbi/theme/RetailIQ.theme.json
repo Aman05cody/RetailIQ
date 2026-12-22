@@ -1,0 +1,41 @@
+{
+  "name": "RetailIQ | Midnight & Tide",
+  "dataColors": [
+    "#168491",
+    "#6577CF",
+    "#E29A5C",
+    "#9EACC0",
+    "#8B73BD",
+    "#35A58F",
+    "#C76881",
+    "#2D92BA"
+  ],
+  "background": "#F3F5F9",
+  "foreground": "#152337",
+  "tableAccent": "#168491",
+  "good": "#15803D",
+  "neutral": "#E29A5C",
+  "bad": "#B91C1C",
+  "textClasses": {
+    "title": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 14,
+      "color": "#152337"
+    },
+    "label": {
+      "fontFace": "Segoe UI",
+      "fontSize": 11,
+      "color": "#68768B"
+    },
+    "callout": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 28,
+      "color": "#152337"
+    },
+    "header": {
+      "fontFace": "Segoe UI Semibold",
+      "fontSize": 12,
+      "color": "#152337"
+    }
+  }
+}

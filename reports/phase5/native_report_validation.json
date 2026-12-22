@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "main_pages": 6,
+  "drillthrough_pages": 1,
+  "visuals": 114,
+  "visuals_per_page": {
+    "Executive": 17,
+    "Sales": 18,
+    "Customers": 18,
+    "Cohorts": 17,
+    "Products": 17,
+    "Logistics": 17,
+    "CategoryDetail": 10
+  },
+  "visual_types": {
+    "slicer": 16,
+    "actionButton": 37,
+    "card": 26,
+    "textbox": 16,
+    "barChart": 4,
+    "lineChart": 6,
+    "tableEx": 6,
+    "pivotTable": 1,
+    "columnChart": 2
+  },
+  "field_bindings_checked": 150,
+  "navigation_targets_checked": 36,
+  "bounds_and_overlap": "PASS",
+  "online_schema_documents_passed": 125,
+  "documents": 125,
+  "schema_unavailable": {},
+  "limitation": "Offline PBIR structural/schema validation only; visual semantics, interaction behavior and Desktop render not executed."
+}

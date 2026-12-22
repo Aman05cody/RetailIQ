@@ -1,0 +1,10 @@
+{
+  "fact_payment.csv": true,
+  "fact_order.csv": true,
+  "fact_review.csv": true,
+  "dim_date.csv": true,
+  "dim_seller.csv": true,
+  "dim_customer.csv": true,
+  "fact_item.csv": true,
+  "dim_product.csv": true
+}

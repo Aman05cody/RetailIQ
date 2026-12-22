@@ -1,0 +1,12 @@
+EVALUATE
+VAR checks = UNION(
+    ROW("Check", "Category bed_bath_table", "Expected", 1023434.76, "Actual", CALCULATE([Item Merchandise Sales], 'dim_product'[category_name] = "bed_bath_table"), "Tolerance", 1e-06),
+    ROW("Check", "Category sports_leisure", "Expected", 954852.55, "Actual", CALCULATE([Item Merchandise Sales], 'dim_product'[category_name] = "sports_leisure"), "Tolerance", 1e-06),
+    ROW("Check", "Category computers_accessories", "Expected", 888724.61, "Actual", CALCULATE([Item Merchandise Sales], 'dim_product'[category_name] = "computers_accessories"), "Tolerance", 1e-06),
+    ROW("Check", "Tender boleto", "Expected", 2769932.58, "Actual", CALCULATE([Tender Value], 'fact_payment'[payment_type] = "boleto"), "Tolerance", 1e-06),
+    ROW("Check", "Tender credit_card", "Expected", 12101094.88, "Actual", CALCULATE([Tender Value], 'fact_payment'[payment_type] = "credit_card"), "Tolerance", 1e-06),
+    ROW("Check", "Tender debit_card", "Expected", 208421.12, "Actual", CALCULATE([Tender Value], 'fact_payment'[payment_type] = "debit_card"), "Tolerance", 1e-06),
+    ROW("Check", "Tender voucher", "Expected", 343013.19, "Actual", CALCULATE([Tender Value], 'fact_payment'[payment_type] = "voucher"), "Tolerance", 1e-06)
+)
+RETURN ADDCOLUMNS(checks, "Status", IF(ISBLANK([Expected]), IF(ISBLANK([Actual]), "PASS", "FAIL"), IF(NOT ISBLANK([Actual]) && ABS([Actual]-[Expected]) <= [Tolerance], "PASS", "FAIL")))
+ORDER BY [Check]

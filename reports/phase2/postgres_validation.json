@@ -1,0 +1,51 @@
+{
+  "server_version": "postgres (PostgreSQL) 16.2",
+  "mode": "single-user PostgreSQL (no network socket)",
+  "status": "PASS",
+  "checks": "8 table counts, 6 order/detail sum procedures, per-order reconciliation, all deferred constraints; fresh-process checks after commit",
+  "table_counts": {
+    "dim_date": 1827,
+    "dim_customer": 99441,
+    "dim_product": 32951,
+    "dim_seller": 3095,
+    "fact_order": 99441,
+    "fact_item": 112650,
+    "fact_payment": 103886,
+    "fact_review": 99224
+  },
+  "reconciliations": {
+    "merchandise_all": {
+      "order_cents": 1359164370,
+      "detail_cents": 1359164370,
+      "difference_cents": 0
+    },
+    "merchandise_delivered": {
+      "order_cents": 1322149811,
+      "detail_cents": 1322149811,
+      "difference_cents": 0
+    },
+    "freight_all": {
+      "order_cents": 225190954,
+      "detail_cents": 225190954,
+      "difference_cents": 0
+    },
+    "freight_delivered": {
+      "order_cents": 219827564,
+      "detail_cents": 219827564,
+      "difference_cents": 0
+    },
+    "payments_all": {
+      "order_cents": 1600887212,
+      "detail_cents": 1600887212,
+      "difference_cents": 0
+    },
+    "payments_delivered": {
+      "order_cents": 1542246177,
+      "detail_cents": 1542246177,
+      "difference_cents": 0
+    }
+  },
+  "order_level_mismatches": 0,
+  "network_loader_test": "BLOCKED - sandbox socket permission",
+  "persistent_database": "temporary test cluster deleted after verification"
+}

@@ -1,0 +1,98 @@
+{
+  "status": "PASS",
+  "views": {
+    "v_executive": {
+      "rows": 1,
+      "columns": 20,
+      "cells_compared": 20,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_monthly_sales": {
+      "rows": 26,
+      "columns": 16,
+      "cells_compared": 416,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_annual_sales": {
+      "rows": 3,
+      "columns": 6,
+      "cells_compared": 18,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_customer_rfm": {
+      "rows": 93358,
+      "columns": 9,
+      "cells_compared": 840222,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_rfm_segments": {
+      "rows": 6,
+      "columns": 5,
+      "cells_compared": 30,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_cohort_retention": {
+      "rows": 552,
+      "columns": 9,
+      "cells_compared": 4968,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_category_performance": {
+      "rows": 74,
+      "columns": 8,
+      "cells_compared": 592,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_product_performance": {
+      "rows": 32216,
+      "columns": 5,
+      "cells_compared": 161080,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_region_performance": {
+      "rows": 27,
+      "columns": 7,
+      "cells_compared": 189,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_delivery_satisfaction": {
+      "rows": 3,
+      "columns": 8,
+      "cells_compared": 24,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_review_delay_correlation": {
+      "rows": 1,
+      "columns": 2,
+      "cells_compared": 2,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_payment_mix": {
+      "rows": 4,
+      "columns": 5,
+      "cells_compared": 20,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_order_status": {
+      "rows": 8,
+      "columns": 3,
+      "cells_compared": 24,
+      "status": "PASS",
+      "mismatches": []
+    }
+  },
+  "total_cells_compared": 1007605,
+  "tolerance": "currency cents/counts/keys/labels exact; derived ratios/means rtol 1e-10, atol 1e-7; nulls match only nulls"
+}

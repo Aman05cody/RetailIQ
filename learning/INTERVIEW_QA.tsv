@@ -1,0 +1,110 @@
+What business problem does RetailIQ solve?|It turns historical e-commerce orders into decision-ready sales, retention, category and logistics analytics.
+What is the original dataset?|Olist Brazilian E-Commerce Public Dataset, nine anonymized relational CSVs covering historical 2016–2018.
+What is the unit of analysis?|It depends on the metric: order for delivery/AOV, item for category, payment for tender and stable customer for repeat behavior.
+Why use a star schema?|It separates descriptive dimensions from measurable facts, making joins and filter propagation predictable.
+Why separate fact_item from fact_payment?|Their independent one-to-many relationships to order would multiply rows in a direct join.
+What is a fact table?|A table at a defined business-event grain containing keys and quantitative or event attributes.
+What is a dimension?|A descriptive entity table used to slice or group facts.
+What is a primary key?|A non-null unique identifier or composite identifier at a table's chosen grain.
+What is a foreign key?|A reference to another table's key; it prevents orphan relationships when enforced.
+Why composite item key?|order_id alone is not unique because one order may contain multiple numbered items.
+Why distinguish customer_id from customer_unique_id?|The first identifies an order-specific customer record; the second links a customer's repeated purchases.
+Why retain postal prefixes as text?|Numeric conversion can remove leading zeros and change identifier semantics.
+Why not join geolocation directly?|Postal prefixes repeat in geolocation; a direct join would fan out facts.
+What is ETL?|Extract source rows, transform and validate them, then load a clean target model.
+How do you handle source immutability?|Read raw CSVs without rewriting them; write processed and audit outputs separately.
+What does a checksum establish?|Byte identity against a recorded version, not semantic accuracy.
+Why integer currency cents?|Exact additive money arithmetic; convert cents to BRL only for presentation.
+How do you handle missing dates?|Keep nulls, test parsing of non-null values, and exclude from affected denominators.
+Why preserve missing monetary totals?|No related transaction is not the same as an observed zero amount.
+Why use a representative review?|Multiple review records could give disproportionate weight to a single order.
+What are anomalies?|Observed inconsistencies like missing keys or differing payment/item totals; record and investigate rather than silently erase.
+How do you validate data quality?|Check schema, keys, orphans, nulls, value ranges and exact reconciliation independently.
+What is a transaction?|A database unit of work that commits atomically or rolls back on failure.
+What does COPY achieve?|Efficient tabular ingestion in PostgreSQL without row-by-row INSERT overhead.
+What are SQL views?|Named reusable SELECT definitions; ordinary views calculate results when queried.
+What is GROUP BY?|It collapses rows into groups so aggregates can be calculated at the declared grain.
+What is a CTE?|A named query expression within a statement that makes multi-step transformations readable.
+What is a window function?|A computation over related rows without collapsing them into a single aggregate row.
+Why use LAG?|It retrieves previous period values for growth calculations on an ordered month spine.
+What is a rolling average?|An average over a trailing window, used to smooth short-run volatility.
+What is a month spine?|A continuous series of months that prevents missing-month rows from distorting lag calculations.
+How is YoY calculated?|Current period / same period last year minus one, only with appropriate comparable coverage.
+Why exclude sparse boundary months?|Observed start and end months may not represent full business periods.
+How is AOV calculated?|Delivered merchandise cents divided by delivered order count, then converted to BRL.
+What is repeat rate?|Distinct customers with two or more delivered orders divided by distinct purchasing customers.
+What is RFM?|Recency of observed last purchase, frequency of delivered orders and monetary merchandise value.
+Is RFM machine learning?|No. This project uses rank-based scoring and heuristic segment labels.
+What is a fixed snapshot?|A reproducible reference date; here 2018-09-01, not today's date.
+What is cohort analysis?|Group by first observed delivered purchase month and track activity by month offset.
+What is right censoring?|An offset beyond the observable data horizon cannot be measured and must be null, not zero.
+How is weighted cohort retention derived?|Sum active customers over eligible cohorts divided by sum eligible original cohort size.
+Why not average cohort percentages naively?|Small and large cohorts would receive identical weight, distorting overall customer-level rates.
+What is Pareto contribution?|Cumulative sales share after ordering categories by sales contribution.
+Why distinguish payment from revenue?|Tender includes freight and payment methods; item merchandise is a distinct measure.
+What is an eligible on-time order?|Delivered order having actual and estimated delivery dates needed for a comparison.
+Does lower review score prove late shipping causes dissatisfaction?|No; association could be confounded by product, region, seller or selection.
+What is Pearson correlation?|Standardized linear co-movement over paired numeric observations, not causation.
+Why reconcile SQL and Python?|Independent implementations reduce the risk of shared SQL logic mistakes and detect field mismatches.
+What is acceptable tolerance?|Exact keys, counts and cents; documented tolerance for non-integer computations.
+What is a semantic model?|A model of typed tables, relationships, measures and business meaning used by a BI engine.
+What is Power Query M?|A functional language for data acquisition and transformations before loading the semantic model.
+What is DAX?|An expression language for tabular-model calculations with context-aware measures.
+What is filter context?|The rows allowed by visual axes, slicers, relationships and expression filters during a measure's evaluation.
+What is row context?|The current row for calculated columns or iterators; distinct from filter context.
+What does CALCULATE do?|Evaluates a measure or expression under a modified filter context.
+Why use KEEPFILTERS?|It intersects the added condition with existing filters rather than replacing them.
+Why use DIVIDE?|It handles zero or blank denominator gracefully, generally returning BLANK.
+Why one-direction relationships?|They limit ambiguous propagation and make fact/dimension filter scope understandable.
+Why inactive alternate date relationships?|Multiple date roles on one fact could create ambiguity; measures can activate the intended alternate role.
+Why disconnected RFM/cohort tables?|They represent fixed aggregate snapshots with different grain, not transaction-time filtered facts.
+How does drill-through work?|A selection carries compatible field filter context to a detail page using exact field lineage.
+What is the difference between tooltips and navigation?|Tooltips reveal contextual values; navigation moves between analytical pages.
+Can a JSON-schema pass prove DAX correct?|No. It validates structure, not the Power BI engine or runtime visual behavior.
+How do you test dashboard accuracy?|Refresh on Desktop, run acceptance DAX queries, compare to SQL, then verify slicers, navigation and drill-through.
+Why is browser preview not Power BI?|It renders aggregate CSV values in HTML and does not execute Power Query, DAX or native reports.
+How would you explain project limits to recruiters?|Historical observational data, no profit, no causal claims, heuristic customer segmentation; Desktop runtime pending until tested.
+How do you choose pandas dtypes before reading files?|Read IDs and postal prefixes as strings to preserve their identity; parse timestamp columns explicitly after ingestion. Infer numeric types only for real numeric measures. Verify nulls and coercion failures before joins.
+What does pandas merge validate do?|It specifies expected cardinality such as many-to-one and raises on an unexpected duplicate key. This exposes grain violations before an aggregate can silently inflate monetary totals.
+What is a vectorized operation?|A column-wide operation performed by pandas or NumPy rather than a Python row loop. It is generally faster and easier to express when the computation is arithmetic, comparison or boolean masking.
+What is a pandas nullable Int64 column?|A nullable extension dtype able to represent integers and missing values without converting keys or cents to floating point. It preserves the distinction between missing and zero.
+What is the difference between isna and filling nulls?|isna detects missingness. Filling replaces it with an assumed value and can change denominators, especially for unknown delivery dates; only fill when the business meaning justifies it.
+How do you use NumPy isclose in ETL?|Compare scaled source money to its rounded cents within a tiny tolerance. Reject values that cannot represent exact cents; then convert to integers for precise aggregation.
+What is a hash-based reproducibility test?|Hash each fresh serialized output and compare against the previous output. Equal hashes demonstrate byte-identical reproduction for the same source and version, not accuracy alone.
+What is a surrogate key?|A warehouse-generated key with stable identity independent of business attributes; here date_key encodes the calendar role and source business IDs maintain factual grain.
+Why keep customer and seller dimensions separate?|Their attributes describe different participants. A customer state measures demand location while seller state measures fulfillment origin; conflating them changes the meaning of region metrics.
+What is role-playing date dimension?|One calendar table can represent purchase, delivery, and estimated delivery dates. The active relationship represents the default purchase role; activate a different role explicitly when needed.
+What is a slowly changing dimension?|A dimension whose descriptive attributes can change over time. Type 1 overwrites current values; Type 2 retains dated versions. RetailIQ uses historical snapshot source characteristics, not a type-2 history.
+What is referential integrity?|The condition that foreign-key values reference valid rows in the related table. Check orphans before load and enforce keys inside PostgreSQL.
+Why is a transaction useful when loading tables?|It ensures a partial load cannot silently become the published warehouse. If a COPY or constraint fails, rollback the transaction and investigate.
+What is a query plan?|The execution strategy PostgreSQL chooses, including scans, joins and sorts. EXPLAIN shows estimates; EXPLAIN ANALYZE runs the query and includes actual timings.
+What are indexes and their tradeoffs?|Indexes can speed selective lookups and joins but take disk space and increase write maintenance. Index based on workload and measured query plans rather than every column.
+How does COUNT differ from COUNT DISTINCT?|COUNT(column) counts nonnull rows; COUNT DISTINCT collapses repeated values. In an item fact, count distinct order IDs for orders, not count item rows.
+What is a LEFT JOIN useful for?|Keep every row from the left relation even when no right match exists. In a complete calendar, it keeps months with no transactions visible rather than compressing time.
+How does NULLIF protect a rate calculation?|NULLIF(denominator,0) returns null at zero, avoiding division-by-zero. NULL represents a rate with no eligible observations, not a measured zero rate.
+How does SQL FILTER differ from WHERE?|WHERE removes rows before grouping. FILTER applies a condition to one aggregate, enabling placed and delivered counts in the same result without separate scans.
+Explain ROWS BETWEEN in a window.|It defines a frame of ordered rows for calculations such as moving averages. A continuous month spine is necessary for row-based frames to represent calendar months.
+How is a cumulative share formed?|Sort categories by descending sales, divide the cumulative amount by total sales, and preserve deterministic ties. The Pareto crossing is the first rank whose cumulative share is at least 80%.
+Why can't tender be joined to categories directly?|A payment belongs to the order, which may contain several categories. Joining without a documented allocation method can attribute the same tender value to multiple categories.
+Can a repeat customer be counted once per month?|Yes, for a monthly distinct count. Summing monthly distinct customer counts can overcount a customer appearing in several months; use the relevant overall distinct scope.
+What does RFM recency mean?|Days from a fixed snapshot date to last observed delivered purchase. Lower recency means a more recent purchase; it is scored in the opposite desirability direction to frequency and monetary value.
+Give a small RFM example.|At a fixed date, customer A last bought 10 days ago, has 3 orders and R$500 merchandise; B last bought 100 days ago, has 1 order and R$100. A ranks stronger on every dimension. Actual RetailIQ labels are rule-based, not probability estimates.
+Explain cohort retention numerically.|A cohort has 200 first observed customers. If 4 make any delivered purchase in month offset 1, retention is 4/200=2%. If month 2 lies beyond coverage, the cell is null, not 0%.
+Why compute weighted cohort retention?|If two eligible cohorts have sizes 100 and 900 with 10 and 18 active customers, weighted retention is 28/1000=2.8%, not the simple mean of 10% and 2%.
+What is left censoring of acquisition?|A customer's first observed purchase may not be their true first purchase before the dataset begins. Label it first observed rather than true acquisition.
+What is a Power Query parameter?|A named configurable value used by transformation scripts. RetailIQDataFolder changes the import source path without rewriting every query.
+What is query folding?|The ability of a connector to push transformations into the source query. CSV imports do not have a database query engine for folding; typed transformations execute during refresh.
+What is a DAX calculated table versus a measure?|A calculated table materializes data at refresh; a measure computes a result at query-time filter context. The model imports precomputed cohort snapshots but dynamically computes measures.
+How does ALLSELECTED differ from ALL?|ALL removes context on targeted columns or table; ALLSELECTED generally preserves outer selections while removing visual-row/column context. This is helpful for selection-relative totals; inspect exact measure behavior in Desktop.
+What is an iterator in DAX?|SUMX and AVERAGEX evaluate an expression for each row in a table before aggregating. The iterator creates row context; CALCULATE can transition context.
+Why does a DAX ratio need context tests?|Different filters change numerator and denominator and may make them zero or incompatible. Test no filter, one value and multiple selection against known SQL examples.
+What is PBIP versus PBIX?|PBIP is a source-format project referencing report and semantic model folders; PBIX is a packaged Desktop file with imported data/model. The latter must be produced by actual Desktop Save As, not renamed from a ZIP.
+What is a PBIR schema validation?|Validation against Microsoft-published JSON structural constraints. It catches malformed definitions and does not evaluate DAX or demonstrate render compatibility.
+Why use independent browser analytics?|The aggregate HTML is lightweight and reproducible on a static host. It presents verified SQL aggregates and interactive local controls, not the Power BI semantic engine.
+How is the dashboard chart period applied?|The executive chart selects full historical or comparable monthly rows from an embedded aggregate dataset. The full-period summary cards stay fixed; labels explicitly identify the chart scope.
+How can you test a chart tooltip?|Hover a plotted mark and verify the tooltip appears with the correct label and value. Keyboard focus should also reveal the same information.
+Why run mobile overflow checks?|A dashboard can look polished on desktop but create horizontal overflow or inaccessible controls at 390px. Test all pages and ensure tab navigation and theme toggle remain usable.
+Why is a static deploy sufficient here?|The browser data is precomputed public aggregate data, no user identity or live write API is needed. Static hosting avoids database and server bills and limits exposure.
+What should never be committed publicly?|Secrets, tokens, raw source data, row-level exports, imported PBIX datasets, environment files and cached local credentials. Publish only authorized code and attributed aggregates.
+What should a good README distinguish?|Implemented features, measured results, source scope, test evidence, deployment and known limitations. Clearly separate actual browser screenshots from untested Desktop rendering.
+Why does a schema check not verify DAX semantics?|JSON schema validates field types and structures, not query-time behavior. Native Desktop refresh and the prepared acceptance queries are the remaining evidence gate.

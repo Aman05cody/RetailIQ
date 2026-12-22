@@ -1,0 +1,23 @@
+{
+  "status": "PASS",
+  "raw_orders_checked": 99441,
+  "csv_rows": {
+    "dim_date": 1827,
+    "dim_customer": 99441,
+    "dim_product": 32951,
+    "dim_seller": 3095,
+    "fact_order": 99441,
+    "fact_item": 112650,
+    "fact_payment": 103886,
+    "fact_review": 99224
+  },
+  "independent_decimal_cents": {
+    "merchandise_all": 1359164370,
+    "freight_all": 225190954,
+    "payments_all": 1600887212,
+    "merchandise_delivered": 1322149811,
+    "freight_delivered": 219827564,
+    "payments_delivered": 1542246177
+  },
+  "per_order_discrepancies": 0
+}

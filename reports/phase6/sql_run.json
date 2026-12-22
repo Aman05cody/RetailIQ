@@ -1,0 +1,20 @@
+{
+  "engine": "postgres (PostgreSQL) 16.2",
+  "mode": "standalone",
+  "elapsed_seconds": 116.809,
+  "exports": {
+    "v_executive": 1,
+    "v_monthly_sales": 26,
+    "v_annual_sales": 3,
+    "v_customer_rfm": 93358,
+    "v_rfm_segments": 6,
+    "v_cohort_retention": 552,
+    "v_category_performance": 74,
+    "v_product_performance": 32216,
+    "v_region_performance": 27,
+    "v_delivery_satisfaction": 3,
+    "v_review_delay_correlation": 1,
+    "v_payment_mix": 4,
+    "v_order_status": 8
+  }
+}

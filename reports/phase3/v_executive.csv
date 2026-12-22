@@ -1,0 +1,2 @@
+placed_orders,delivered_orders,canceled_orders,unavailable_orders,merchandise_cents,freight_cents,payment_cents,aov_eligible_orders,on_time_eligible_orders,on_time_orders,delivery_eligible_orders,avg_delivery_days,reviewed_orders,avg_review_score,purchasing_customers,repeat_customers,aov_cents,repeat_rate,cancellation_rate,on_time_rate
+99441,96478,625,609,1322149811,219827564,1542246177,96478,96470,89936,96470,12.558217098051713,95832,4.1559082561148677,93358,2801,13704.158575011920,0.03000278497825574670,0.00628513389849257349,0.93226909920182440137

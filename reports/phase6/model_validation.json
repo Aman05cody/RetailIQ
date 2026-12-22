@@ -1,0 +1,25 @@
+{
+  "status": "PASS",
+  "tables": {
+    "dim_date": 1827,
+    "dim_customer": 99441,
+    "dim_product": 32951,
+    "dim_seller": 3095,
+    "fact_order": 99441,
+    "fact_item": 112650,
+    "fact_payment": 103886,
+    "fact_review": 99224,
+    "rfm_snapshot": 93358,
+    "cohort_retention": 552
+  },
+  "total_import_rows": 646425,
+  "columns_type_checked": 102,
+  "relationships": 12,
+  "active_relationships": 10,
+  "inactive_relationships": 2,
+  "measures": 49,
+  "measure_reference_checks": 120,
+  "desktop_validation_cases_prepared": 157,
+  "pbip_pbir_schema_validation": {},
+  "limitations": "Static syntax/structure/type and source references only. No M evaluation, semantic engine DAX evaluation, Desktop open/refresh or theme import tested."
+}

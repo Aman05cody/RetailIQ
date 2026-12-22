@@ -1,0 +1,35 @@
+EVALUATE
+VAR checks = UNION(
+    ROW("Check", "Placed Orders", "Expected", 99441, "Actual", [Placed Orders], "Tolerance", 0),
+    ROW("Check", "Delivered Orders", "Expected", 96478, "Actual", [Delivered Orders], "Tolerance", 0),
+    ROW("Check", "Canceled Orders", "Expected", 625, "Actual", [Canceled Orders], "Tolerance", 0),
+    ROW("Check", "Unavailable Orders", "Expected", 609, "Actual", [Unavailable Orders], "Tolerance", 0),
+    ROW("Check", "Purchasing Customers", "Expected", 93358, "Actual", [Purchasing Customers], "Tolerance", 0),
+    ROW("Check", "Repeat Customers", "Expected", 2801, "Actual", [Repeat Customers], "Tolerance", 0),
+    ROW("Check", "On Time Eligible Orders", "Expected", 96470, "Actual", [On Time Eligible Orders], "Tolerance", 0),
+    ROW("Check", "On Time Orders", "Expected", 89936, "Actual", [On Time Orders], "Tolerance", 0),
+    ROW("Check", "Reviewed Orders", "Expected", 95832, "Actual", [Reviewed Orders], "Tolerance", 0),
+    ROW("Check", "Delivery Duration Eligible Orders", "Expected", 96470, "Actual", [Delivery Duration Eligible Orders], "Tolerance", 0),
+    ROW("Check", "Merchandise Sales", "Expected", 13221498.11, "Actual", [Merchandise Sales], "Tolerance", 1e-06),
+    ROW("Check", "Freight Charged", "Expected", 2198275.64, "Actual", [Freight Charged], "Tolerance", 1e-06),
+    ROW("Check", "Customer Payments", "Expected", 15422461.77, "Actual", [Customer Payments], "Tolerance", 1e-06),
+    ROW("Check", "Average Order Value", "Expected", 137.0415857501192, "Actual", [Average Order Value], "Tolerance", 1e-06),
+    ROW("Check", "Repeat Purchase Rate", "Expected", 0.0300027849782557, "Actual", [Repeat Purchase Rate], "Tolerance", 1e-07),
+    ROW("Check", "Cancellation Rate", "Expected", 0.0062851338984925, "Actual", [Cancellation Rate], "Tolerance", 1e-07),
+    ROW("Check", "On Time Delivery Rate", "Expected", 0.9322690992018244, "Actual", [On Time Delivery Rate], "Tolerance", 1e-07),
+    ROW("Check", "Average Review Score", "Expected", 4.155908256114868, "Actual", [Average Review Score], "Tolerance", 1e-07),
+    ROW("Check", "Average Delivery Days", "Expected", 12.558217098051712, "Actual", [Average Delivery Days], "Tolerance", 1e-07),
+    ROW("Check", "Item revenue equals order grain", "Expected", 13221498.11, "Actual", [Item Merchandise Sales], "Tolerance", 1e-06),
+    ROW("Check", "Tender equals order grain", "Expected", 15422461.77, "Actual", [Tender Value], "Tolerance", 1e-06),
+    ROW("Check", "New customers total", "Expected", 93358, "Actual", [New Customers], "Tolerance", 0),
+    ROW("Check", "Late Orders", "Expected", 6534, "Actual", [Late Orders], "Tolerance", 0),
+    ROW("Check", "Unknown-dated deliveries", "Expected", 8, "Actual", CALCULATE([Delivered Orders], 'fact_order'[delivery_group] = "Unknown delivery"), "Tolerance", 0),
+    ROW("Check", "RFM Customers", "Expected", 93358, "Actual", [RFM Customers], "Tolerance", 0),
+    ROW("Check", "RFM At risk repeat", "Expected", 997, "Actual", CALCULATE([RFM Customers], 'rfm_snapshot'[segment] = "At risk repeat"), "Tolerance", 0),
+    ROW("Check", "RFM Champions", "Expected", 931, "Actual", CALCULATE([RFM Customers], 'rfm_snapshot'[segment] = "Champions"), "Tolerance", 0),
+    ROW("Check", "RFM Developing", "Expected", 18047, "Actual", CALCULATE([RFM Customers], 'rfm_snapshot'[segment] = "Developing"), "Tolerance", 0),
+    ROW("Check", "RFM Dormant one-time", "Expected", 36392, "Actual", CALCULATE([RFM Customers], 'rfm_snapshot'[segment] = "Dormant one-time"), "Tolerance", 0),
+    ROW("Check", "RFM Loyal", "Expected", 873, "Actual", CALCULATE([RFM Customers], 'rfm_snapshot'[segment] = "Loyal"), "Tolerance", 0)
+)
+RETURN ADDCOLUMNS(checks, "Status", IF(ISBLANK([Expected]), IF(ISBLANK([Actual]), "PASS", "FAIL"), IF(NOT ISBLANK([Actual]) && ABS([Actual]-[Expected]) <= [Tolerance], "PASS", "FAIL")))
+ORDER BY [Check]

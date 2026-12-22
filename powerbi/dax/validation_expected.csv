@@ -1,0 +1,158 @@
+Check,Expected,Tolerance
+Placed Orders,99441,0
+Delivered Orders,96478,0
+Canceled Orders,625,0
+Unavailable Orders,609,0
+Purchasing Customers,93358,0
+Repeat Customers,2801,0
+On Time Eligible Orders,96470,0
+On Time Orders,89936,0
+Reviewed Orders,95832,0
+Delivery Duration Eligible Orders,96470,0
+Merchandise Sales,13221498.11,1e-06
+Freight Charged,2198275.64,1e-06
+Customer Payments,15422461.77,1e-06
+Average Order Value,137.0415857501192,1e-06
+Repeat Purchase Rate,0.0300027849782557,1e-07
+Cancellation Rate,0.0062851338984925,1e-07
+On Time Delivery Rate,0.9322690992018244,1e-07
+Average Review Score,4.155908256114868,1e-07
+Average Delivery Days,12.558217098051712,1e-07
+Item revenue equals order grain,13221498.11,1e-06
+Tender equals order grain,15422461.77,1e-06
+New customers total,93358,0
+Late Orders,6534,0
+Unknown-dated deliveries,8,0
+RFM Customers,93358,0
+RFM At risk repeat,997,0
+RFM Champions,931,0
+RFM Developing,18047,0
+RFM Dormant one-time,36392,0
+RFM Loyal,873,0
+RFM Recent one-time,36118,0
+Cohort month 0 retention,1.0,1e-07
+Cohort month 1 retention,0.0048303622771707876,1e-07
+Cohort month 3 retention,0.002555808474102472,1e-07
+Cohort month 6 retention,0.002316280921445504,1e-07
+Cohort month 12 retention,0.0016821643848418297,1e-07
+Cohort month 23 retention,,1e-07
+Cohort multi-offset blank,,0
+2016-09 Merchandise Sales,134.97,1e-06
+2016-09 Merchandise MoM Growth,,1e-07
+2016-09 Merchandise YoY Growth,,1e-07
+2016-09 Merchandise 3M Moving Average,,1e-06
+2016-10 Merchandise Sales,40325.11,1e-06
+2016-10 Merchandise MoM Growth,,1e-07
+2016-10 Merchandise YoY Growth,,1e-07
+2016-10 Merchandise 3M Moving Average,,1e-06
+2016-11 Merchandise Sales,,1e-06
+2016-11 Merchandise MoM Growth,,1e-07
+2016-11 Merchandise YoY Growth,,1e-07
+2016-11 Merchandise 3M Moving Average,,1e-06
+2016-12 Merchandise Sales,10.9,1e-06
+2016-12 Merchandise MoM Growth,,1e-07
+2016-12 Merchandise YoY Growth,,1e-07
+2016-12 Merchandise 3M Moving Average,,1e-06
+2017-01 Merchandise Sales,111798.36,1e-06
+2017-01 Merchandise MoM Growth,,1e-07
+2017-01 Merchandise YoY Growth,,1e-07
+2017-01 Merchandise 3M Moving Average,,1e-06
+2017-02 Merchandise Sales,234223.4,1e-06
+2017-02 Merchandise MoM Growth,1.0950521993345876,1e-07
+2017-02 Merchandise YoY Growth,,1e-07
+2017-02 Merchandise 3M Moving Average,,1e-06
+2017-03 Merchandise Sales,359198.85,1e-06
+2017-03 Merchandise MoM Growth,0.5335737163750504,1e-07
+2017-03 Merchandise YoY Growth,,1e-07
+2017-03 Merchandise 3M Moving Average,235073.53666666665,1e-06
+2017-04 Merchandise Sales,340669.68,1e-06
+2017-04 Merchandise MoM Growth,-0.0515847141492797,1e-07
+2017-04 Merchandise YoY Growth,,1e-07
+2017-04 Merchandise 3M Moving Average,311363.9766666666,1e-06
+2017-05 Merchandise Sales,489338.25,1e-06
+2017-05 Merchandise MoM Growth,0.4364009441638598,1e-07
+2017-05 Merchandise YoY Growth,,1e-07
+2017-05 Merchandise 3M Moving Average,396402.26,1e-06
+2017-06 Merchandise Sales,421923.37,1e-06
+2017-06 Merchandise MoM Growth,-0.1377674440941414,1e-07
+2017-06 Merchandise YoY Growth,,1e-07
+2017-06 Merchandise 3M Moving Average,417310.4333333333,1e-06
+2017-07 Merchandise Sales,481604.52,1e-06
+2017-07 Merchandise MoM Growth,0.1414502116818037,1e-07
+2017-07 Merchandise YoY Growth,,1e-07
+2017-07 Merchandise 3M Moving Average,464288.71333333326,1e-06
+2017-08 Merchandise Sales,554699.7,1e-06
+2017-08 Merchandise MoM Growth,0.1517742815204475,1e-07
+2017-08 Merchandise YoY Growth,,1e-07
+2017-08 Merchandise 3M Moving Average,486075.8633333333,1e-06
+2017-09 Merchandise Sales,607399.67,1e-06
+2017-09 Merchandise MoM Growth,0.0950063070162107,1e-07
+2017-09 Merchandise YoY Growth,,1e-07
+2017-09 Merchandise 3M Moving Average,547901.2966666666,1e-06
+2017-10 Merchandise Sales,648247.65,1e-06
+2017-10 Merchandise MoM Growth,0.067250579836502,1e-07
+2017-10 Merchandise YoY Growth,,1e-07
+2017-10 Merchandise 3M Moving Average,603449.0066666666,1e-06
+2017-11 Merchandise Sales,987765.37,1e-06
+2017-11 Merchandise MoM Growth,0.5237469352954846,1e-07
+2017-11 Merchandise YoY Growth,,1e-07
+2017-11 Merchandise 3M Moving Average,747804.23,1e-06
+2017-12 Merchandise Sales,726033.19,1e-06
+2017-12 Merchandise MoM Growth,-0.264974039330818,1e-07
+2017-12 Merchandise YoY Growth,,1e-07
+2017-12 Merchandise 3M Moving Average,787348.7366666666,1e-06
+2018-01 Merchandise Sales,924645.0,1e-06
+2018-01 Merchandise MoM Growth,0.2735574802027989,1e-07
+2018-01 Merchandise YoY Growth,7.270649050665859,1e-07
+2018-01 Merchandise 3M Moving Average,879481.1866666665,1e-06
+2018-02 Merchandise Sales,826437.13,1e-06
+2018-02 Merchandise MoM Growth,-0.1062114324957145,1e-07
+2018-02 Merchandise YoY Growth,2.528414026950339,1e-07
+2018-02 Merchandise 3M Moving Average,825705.1066666666,1e-06
+2018-03 Merchandise Sales,953356.25,1e-06
+2018-03 Merchandise MoM Growth,0.1535738356770103,1e-07
+2018-03 Merchandise YoY Growth,1.654118324710672,1e-07
+2018-03 Merchandise 3M Moving Average,901479.46,1e-06
+2018-04 Merchandise Sales,973534.09,1e-06
+2018-04 Merchandise MoM Growth,0.0211650576581419,1e-07
+2018-04 Merchandise YoY Growth,1.85770688486278,1e-07
+2018-04 Merchandise 3M Moving Average,917775.8233333331,1e-06
+2018-05 Merchandise Sales,977544.69,1e-06
+2018-05 Merchandise MoM Growth,0.0041196297502021,1e-07
+2018-05 Merchandise YoY Growth,0.9976870600244307,1e-07
+2018-05 Merchandise 3M Moving Average,968145.01,1e-06
+2018-06 Merchandise Sales,856077.86,1e-06
+2018-06 Merchandise MoM Growth,-0.1242570608204111,1e-07
+2018-06 Merchandise YoY Growth,1.0289889607205214,1e-07
+2018-06 Merchandise 3M Moving Average,935718.88,1e-06
+2018-07 Merchandise Sales,867953.46,1e-06
+2018-07 Merchandise MoM Growth,0.013872102708041,1e-07
+2018-07 Merchandise YoY Growth,0.802212030734263,1e-07
+2018-07 Merchandise 3M Moving Average,900525.3366666666,1e-06
+2018-08 Merchandise Sales,838576.64,1e-06
+2018-08 Merchandise MoM Growth,-0.0338460774152568,1e-07
+2018-08 Merchandise YoY Growth,0.5117668893637404,1e-07
+2018-08 Merchandise 3M Moving Average,854202.6533333333,1e-06
+2018-09 Merchandise Sales,,1e-06
+2018-09 Merchandise MoM Growth,,1e-07
+2018-09 Merchandise YoY Growth,,1e-07
+2018-09 Merchandise 3M Moving Average,,1e-06
+2018-10 Merchandise Sales,,1e-06
+2018-10 Merchandise MoM Growth,,1e-07
+2018-10 Merchandise YoY Growth,,1e-07
+2018-10 Merchandise 3M Moving Average,,1e-06
+2016 annual YoY suppressed,,0
+2017 annual YoY suppressed,,0
+2018 annual YoY suppressed,,0
+Late review score,2.270490518727472,1e-07
+On time review score,4.290386055923885,1e-07
+Unknown delivery review score,4.5,1e-07
+Category health_beauty,1233131.72,1e-06
+Category watches_gifts,1166176.98,1e-06
+Category bed_bath_table,1023434.76,1e-06
+Category sports_leisure,954852.55,1e-06
+Category computers_accessories,888724.61,1e-06
+Tender boleto,2769932.58,1e-06
+Tender credit_card,12101094.88,1e-06
+Tender debit_card,208421.12,1e-06
+Tender voucher,343013.19,1e-06

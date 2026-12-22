@@ -1,0 +1,110 @@
+[
+  {
+    "from_table": "fact_order",
+    "from_column": "purchase_date_key",
+    "to_table": "dim_date",
+    "to_column": "date_key",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_order",
+    "from_column": "customer_id",
+    "to_table": "dim_customer",
+    "to_column": "customer_id",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_item",
+    "from_column": "purchase_date_key",
+    "to_table": "dim_date",
+    "to_column": "date_key",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_item",
+    "from_column": "customer_id",
+    "to_table": "dim_customer",
+    "to_column": "customer_id",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_payment",
+    "from_column": "purchase_date_key",
+    "to_table": "dim_date",
+    "to_column": "date_key",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_payment",
+    "from_column": "customer_id",
+    "to_table": "dim_customer",
+    "to_column": "customer_id",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_review",
+    "from_column": "purchase_date_key",
+    "to_table": "dim_date",
+    "to_column": "date_key",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_review",
+    "from_column": "customer_id",
+    "to_table": "dim_customer",
+    "to_column": "customer_id",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_item",
+    "from_column": "product_id",
+    "to_table": "dim_product",
+    "to_column": "product_id",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_item",
+    "from_column": "seller_id",
+    "to_table": "dim_seller",
+    "to_column": "seller_id",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": true
+  },
+  {
+    "from_table": "fact_order",
+    "from_column": "delivered_date_key",
+    "to_table": "dim_date",
+    "to_column": "date_key",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": false
+  },
+  {
+    "from_table": "fact_order",
+    "from_column": "estimated_date_key",
+    "to_table": "dim_date",
+    "to_column": "date_key",
+    "cardinality": "many-to-one",
+    "direction": "single dimension to fact",
+    "active": false
+  }
+]

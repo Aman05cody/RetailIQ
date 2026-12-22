@@ -1,0 +1,174 @@
+{
+  "status": "PASS",
+  "tables": {
+    "dim_date": 1827,
+    "dim_customer": 99441,
+    "dim_product": 32951,
+    "dim_seller": 3095,
+    "fact_order": 99441,
+    "fact_item": 112650,
+    "fact_payment": 103886,
+    "fact_review": 99224,
+    "rfm_snapshot": 93358,
+    "cohort_retention": 552
+  },
+  "unique_grains": 10,
+  "relationships_validated": 12,
+  "foreign_keys": [
+    [
+      "fact_order",
+      "purchase_date_key",
+      "dim_date",
+      "date_key"
+    ],
+    [
+      "fact_order",
+      "customer_id",
+      "dim_customer",
+      "customer_id"
+    ],
+    [
+      "fact_item",
+      "purchase_date_key",
+      "dim_date",
+      "date_key"
+    ],
+    [
+      "fact_item",
+      "customer_id",
+      "dim_customer",
+      "customer_id"
+    ],
+    [
+      "fact_payment",
+      "purchase_date_key",
+      "dim_date",
+      "date_key"
+    ],
+    [
+      "fact_payment",
+      "customer_id",
+      "dim_customer",
+      "customer_id"
+    ],
+    [
+      "fact_review",
+      "purchase_date_key",
+      "dim_date",
+      "date_key"
+    ],
+    [
+      "fact_review",
+      "customer_id",
+      "dim_customer",
+      "customer_id"
+    ],
+    [
+      "fact_item",
+      "product_id",
+      "dim_product",
+      "product_id"
+    ],
+    [
+      "fact_item",
+      "seller_id",
+      "dim_seller",
+      "seller_id"
+    ],
+    [
+      "fact_order",
+      "delivered_date_key",
+      "dim_date",
+      "date_key"
+    ],
+    [
+      "fact_order",
+      "estimated_date_key",
+      "dim_date",
+      "date_key"
+    ]
+  ],
+  "aggregate_reference_views": 11,
+  "aggregate_reference_cells": 6303,
+  "aggregate_reconciliation": {
+    "v_executive": {
+      "rows": 1,
+      "columns": 20,
+      "cells_compared": 20,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_monthly_sales": {
+      "rows": 26,
+      "columns": 16,
+      "cells_compared": 416,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_annual_sales": {
+      "rows": 3,
+      "columns": 6,
+      "cells_compared": 18,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_rfm_segments": {
+      "rows": 6,
+      "columns": 5,
+      "cells_compared": 30,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_cohort_retention": {
+      "rows": 552,
+      "columns": 9,
+      "cells_compared": 4968,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_category_performance": {
+      "rows": 74,
+      "columns": 8,
+      "cells_compared": 592,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_region_performance": {
+      "rows": 27,
+      "columns": 7,
+      "cells_compared": 189,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_delivery_satisfaction": {
+      "rows": 3,
+      "columns": 8,
+      "cells_compared": 24,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_review_delay_correlation": {
+      "rows": 1,
+      "columns": 2,
+      "cells_compared": 2,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_payment_mix": {
+      "rows": 4,
+      "columns": 5,
+      "cells_compared": 20,
+      "status": "PASS",
+      "mismatches": []
+    },
+    "v_order_status": {
+      "rows": 8,
+      "columns": 3,
+      "cells_compared": 24,
+      "status": "PASS",
+      "mismatches": []
+    }
+  },
+  "currency_cents": 1322149811,
+  "note": "Python/static validation, not Power BI engine processing"
+}

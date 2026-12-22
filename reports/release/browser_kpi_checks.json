@@ -1,0 +1,103 @@
+{
+  "status": "PASS",
+  "kpis_checked": 24,
+  "pages": {
+    "Executive": {
+      "expected": [
+        "R$13.22M",
+        "96,478",
+        "R$137.04",
+        "93.23%"
+      ],
+      "displayed": [
+        "R$13.22M",
+        "96,478",
+        "R$137.04",
+        "93.23%"
+      ],
+      "status": "PASS"
+    },
+    "Sales": {
+      "expected": [
+        "R$13.22M",
+        "R$2.20M",
+        "R$15.42M",
+        "R$137.04"
+      ],
+      "displayed": [
+        "R$13.22M",
+        "R$2.20M",
+        "R$15.42M",
+        "R$137.04"
+      ],
+      "status": "PASS"
+    },
+    "Customers": {
+      "expected": [
+        "93,358",
+        "2,801",
+        "3.00%",
+        "93,358"
+      ],
+      "displayed": [
+        "93,358",
+        "2,801",
+        "3.00%",
+        "93,358"
+      ],
+      "status": "PASS"
+    },
+    "Cohorts": {
+      "expected": [
+        "Month 1",
+        "86,950",
+        "420",
+        "0.48%"
+      ],
+      "displayed": [
+        "Month 1",
+        "86,950",
+        "420",
+        "0.48%"
+      ],
+      "status": "PASS"
+    },
+    "Products": {
+      "expected": [
+        "110,197",
+        "R$13.22M",
+        "74",
+        "39.83%"
+      ],
+      "displayed": [
+        "110,197",
+        "R$13.22M",
+        "74",
+        "39.83%"
+      ],
+      "status": "PASS"
+    },
+    "Logistics": {
+      "expected": [
+        "93.23%",
+        "6,534",
+        "12.56 d",
+        "4.16 / 5"
+      ],
+      "displayed": [
+        "93.23%",
+        "6,534",
+        "12.56 d",
+        "4.16 / 5"
+      ],
+      "status": "PASS"
+    }
+  },
+  "console_errors": [],
+  "links": [
+    "#executive",
+    "https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce",
+    "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+  ],
+  "external_link_note": "Publisher and Creative Commons pages independently located; no production deployment URL."
+}

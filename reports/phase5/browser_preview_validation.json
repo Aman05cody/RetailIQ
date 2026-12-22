@@ -1,0 +1,46 @@
+{
+  "status": "PASS",
+  "browser": "Chromium via Playwright",
+  "pages": [
+    {
+      "page": "Executive",
+      "heading": "Executive Overview",
+      "screenshot": "Executive.png",
+      "navigation": "PASS"
+    },
+    {
+      "page": "Sales",
+      "heading": "Sales and Revenue Analytics",
+      "screenshot": "Sales.png",
+      "navigation": "PASS"
+    },
+    {
+      "page": "Customers",
+      "heading": "Customer Intelligence and RFM",
+      "screenshot": "Customers.png",
+      "navigation": "PASS"
+    },
+    {
+      "page": "Cohorts",
+      "heading": "Cohort Retention",
+      "screenshot": "Cohorts.png",
+      "navigation": "PASS"
+    },
+    {
+      "page": "Products",
+      "heading": "Product and Category Analytics",
+      "screenshot": "Products.png",
+      "navigation": "PASS"
+    },
+    {
+      "page": "Logistics",
+      "heading": "Logistics and Customer Satisfaction",
+      "screenshot": "Logistics.png",
+      "navigation": "PASS"
+    }
+  ],
+  "cohort_offset_control": "PASS",
+  "mobile_executive_no_horizontal_overflow": "PASS",
+  "javascript_errors": [],
+  "note": "Screenshots of standalone browser design preview using aggregate data, not actual Power BI Desktop."
+}
