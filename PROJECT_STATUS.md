@@ -1,5 +1,12 @@
 # RetailIQ project status — Commerce extension
 
+## RetailIQ 3.0 — Studio Edit redesign (2026-12-23)
+
+- Existing public commerce storefront https://retail-iq-smoky.vercel.app, API https://retailiq-commerce-api.onrender.com, and historical BI https://retailiq-web-five.vercel.app reachable before redesign deployment. Render latest backend deployment is live, exact production CORS verified. Dedicated Neon PostgreSQL 18 commerce schema observed.
+- Frontend-only redesign: dynamic original procedural Three.js headphone viewer, PBR studio lighting, drag and keyboard rotation, scroll camera interpolation, reduced-motion and photo fallback, premium catalog, auth/checkout review, dedicated administration and inventory, separate Intelligence hub.
+- Actual local verification: optimized Next.js static build, 6/6 isolated PostgreSQL regression groups, 18 local Chromium journey checks with zero page errors. Production API only: 11 synthetic QA checks including duplicate checkout, cancellation and stock restored 46 → 45 → 46. No production admin credential access or new UI verification claimed.
+- No backend, schema, historical warehouse or Power BI changes. Frontend Git publication and existing Vercel production deployment are separate; verify live revision before portfolio update. Read commerce/reports/V3_RELEASE_REPORT.md for scope and limitations.
+
 ## Public deployment checkpoint — 2026-12-23
 
 - Created dedicated Render Free Python web service `retailiq-commerce-api` (Singapore), URL assigned: https://retailiq-commerce-api.onrender.com. Root `commerce/api`, build `pip install -r requirements.txt`, start `sh start.sh`, health `/health`. Auto-deploy disabled while secrets are configured. URL assignment is not evidence of a healthy deployment.

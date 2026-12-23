@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "checks": [
+    "health",
+    "live catalog and details",
+    "registration",
+    "customer cannot access admin",
+    "login/logout and database-backed bag, wishlist, address persistence",
+    "simulated checkout, server price",
+    "duplicate checkout replay same order",
+    "order history and detail",
+    "stock decreased by one",
+    "cancelled test order",
+    "stock restored"
+  ],
+  "qa_order_id": 1,
+  "stock_before": 46,
+  "stock_after_checkout": 45,
+  "stock_after_cancel": 46,
+  "scope": "production API only; synthetic customer, fictional address and cancelled QA order retained; no private credentials recorded"
+}

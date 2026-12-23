@@ -1,4 +1,6 @@
 # RetailIQ Commerce extension
+
+**RetailIQ 3.0 / Studio Edit:** Original procedural Three.js PBR product viewer (dynamic bundle, mouse/keyboard controls, scroll camera, reduced motion and image fallback), editorial storefront, checkout review and dedicated admin operations. Existing production URLs: https://retail-iq-smoky.vercel.app and https://retailiq-commerce-api.onrender.com. Do not replace or reconfigure existing infrastructure. See [v3 verification and deployment notes](reports/V3_RELEASE_REPORT.md).
 Synthetic Indian-rupee demo storefront; independent of Olist historical BRL analytics. No real payments, fulfillment, or personal shipping information. Existing BI assets and static site under root web/ remain intact.
 
 ## Local setup (Windows/macOS/Linux)

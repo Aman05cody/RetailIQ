@@ -1,0 +1,38 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Three.js WebGL canvas, drag and reset controls",
+    "registration through actual API",
+    "address",
+    "search",
+    "wishlist",
+    "cart",
+    "checkout",
+    "order confirmation",
+    "admin sign in",
+    "operational metrics",
+    "order status change",
+    "stock adjustment",
+    "customer login, persisted wishlist and address, cancellation",
+    "theme switch",
+    "390px mobile layout",
+    "768px, 1024px, 1440px no page overflow",
+    "reduced motion starts viewer paused",
+    "WebGL unavailable fallback photograph"
+  ],
+  "page_errors": [],
+  "transport": "Real loopback HTTP, FastAPI and PostgreSQL",
+  "screenshots": [
+    "Admin_Inventory.png",
+    "Admin_Overview.png",
+    "Catalog.png",
+    "Checkout.png",
+    "Graphics_Fallback.png",
+    "Homepage_Dark.png",
+    "Operational_Analytics.png",
+    "Order_Confirmation.png",
+    "Product_Detail.png",
+    "Storefront_Light.png",
+    "Storefront_Mobile.png"
+  ]
+}
