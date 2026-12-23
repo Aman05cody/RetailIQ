@@ -1,0 +1,22 @@
+test_comparator_checks_keys_and_order (test_analytics.AnalyticsTests.test_comparator_checks_keys_and_order) ... ok
+test_comparator_detects_exact_count_mismatch (test_analytics.AnalyticsTests.test_comparator_detects_exact_count_mismatch) ... ok
+test_comparator_distinguishes_null_and_zero (test_analytics.AnalyticsTests.test_comparator_distinguishes_null_and_zero) ... ok
+test_zero_denominator_blank (test_analytics.AnalyticsTests.test_zero_denominator_blank) ... ok
+test_date_key_nullable (test_etl.ETLTests.test_date_key_nullable) ... ok
+test_exact_cents (test_etl.ETLTests.test_exact_cents) ... ok
+test_fractional_cent_rejected (test_etl.ETLTests.test_fractional_cent_rejected) ... ok
+test_grain_aggregation (test_etl.ETLTests.test_grain_aggregation) ... ok
+test_fixed_snapshot_disconnected (test_powerbi.PowerBIModelTests.test_fixed_snapshot_disconnected) ... ok
+test_pbir_reference (test_powerbi.PowerBIModelTests.test_pbir_reference) ... ok
+test_query_count (test_powerbi.PowerBIModelTests.test_query_count) ... ok
+test_star_edges (test_powerbi.PowerBIModelTests.test_star_edges) ... ok
+test_unique_explicit_measures (test_powerbi.PowerBIModelTests.test_unique_explicit_measures) ... ok
+test_contract_and_hash (test_source_intake.SourceIntakeTests.test_contract_and_hash) ... ok
+test_duplicate_header (test_source_intake.SourceIntakeTests.test_duplicate_header) ... ok
+test_missing_required_column (test_source_intake.SourceIntakeTests.test_missing_required_column) ... ok
+test_missing_sources (test_source_intake.SourceIntakeTests.test_missing_sources) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 0.062s
+
+OK

@@ -1,0 +1,28 @@
+============================= test session starts ==============================
+platform linux -- Python 3.12.16, pytest-9.2.0, pluggy-1.7.0 -- /opt/codex/runtimes/codex-primary-runtime/dependencies/python/bin/python
+cachedir: .pytest_cache
+rootdir: /workspace/scratch/aaeadecdfa17/RetailIQ
+plugins: platformdirs-4.16.0, anyio-4.14.2
+collecting ... collected 6 items
+
+commerce/tests/test_api.py::test_auth PASSED                             [ 16%]
+commerce/tests/test_api.py::test_catalog_and_product_crud PASSED         [ 33%]
+commerce/tests/test_api.py::test_cart_wishlist_checkout_and_cancel PASSED [ 50%]
+commerce/tests/test_api.py::test_order_status_and_reporting PASSED       [ 66%]
+commerce/tests/test_api.py::test_stock_adjustment PASSED                 [ 83%]
+commerce/tests/test_api.py::test_concurrent_checkout SKIPPED (Requir...) [100%]
+
+=============================== warnings summary ===============================
+../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/anyio/pytest_plugin.py:14: PytestRemovedIn10Warning: _pytest.python.CallSpec2 has been renamed to CallSpec.
+  The CallSpec2 alias will be removed in pytest 10.
+  Update imports to use CallSpec instead.
+  See https://docs.pytest.org/en/stable/deprecations.html#callspec2-renamed
+    from _pytest.python import CallSpec2
+
+../../../../opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1
+  /opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+================== 5 passed, 1 skipped, 2 warnings in 11.89s ===================

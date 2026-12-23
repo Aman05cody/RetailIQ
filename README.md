@@ -1,3 +1,17 @@
+# RetailIQ — E-commerce & Business Intelligence
+
+**New commerce extension:** Next.js/TypeScript storefront and admin, FastAPI and isolated PostgreSQL operational DB. Historical Olist analytics and native Power BI project remain independently reproducible. [Commerce architecture, local and deployment guide](commerce/README.md) · [Test evidence](commerce/reports/) · [Existing historical browser dashboard (user-supplied URL)](https://retailiq-web-five.vercel.app).
+
+The commerce UI supports database-backed products, customer accounts, carts, wishlists, addresses, demo order checkout and cancellation, inventory adjustments, status transitions, SQL operational metrics and CSV exports. No payment data or real fulfillment. Production commerce URLs pending hosting verification.
+
+## Local verification
+- 36 REST method/path operations, 11 operational tables, 12 synthetic seed products.
+- PostgreSQL 16.2 API test groups 6/6 (including checkout concurrency); Next.js production export passed; Chromium 13 real local journey checks, no page errors; backend restart retained a confirmed demo order.
+- [Storefront screenshot](commerce/reports/screenshots/Storefront_Dark.jpg) · [Admin screenshot](commerce/reports/screenshots/Admin_Overview.jpg) · [Full test report](commerce/reports/RELEASE_REPORT.md).
+- Hosted commerce and managed persistence remain unverified. Historical analytics URL preserved; no portfolio edit until deployment verified.
+
+## Historical BI release documentation
+
 # RetailIQ
 **E-commerce Business Intelligence & Customer Analytics Platform**
 

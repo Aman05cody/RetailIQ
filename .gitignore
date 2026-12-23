@@ -18,3 +18,9 @@ kaggle.json
 data/powerbi_import/
 **/.pbi/
 **/.platform
+commerce/store/node_modules/
+commerce/store/.next/
+commerce/store/out/
+commerce/store/next-env.d.ts
+commerce/.local/
+commerce/reports/screenshots/*.png

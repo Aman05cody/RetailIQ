@@ -1,0 +1,18 @@
+/home/agent/.local/lib/python3.12/site-packages/platformdirs/api.py:443: RuntimeDirWarning: XDG_RUNTIME_DIR /home/agent/.local/run has mode 0755, not 0700, falling back to /tmp/runtime-1000
+  return Path(self.user_runtime_dir)
+{
+  "status": "PASS",
+  "server": "postgres (PostgreSQL) 16.2",
+  "tables": 11,
+  "checks": [
+    "DDL",
+    "foreign keys defined",
+    "transaction",
+    "FOR UPDATE syntax",
+    "stock decrement",
+    "order/item totals",
+    "fresh process persistence",
+    "rollback"
+  ],
+  "limitations": "Single-user mode; no API connection, concurrent requests or managed database durability tested."
+}

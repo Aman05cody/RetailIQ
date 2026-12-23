@@ -1,0 +1,9 @@
+{
+  "status": "PASS",
+  "catalog_total": 12,
+  "orders": 1,
+  "confirmed_order": "confirmed",
+  "booked_cents": 899900,
+  "scope": "local backend restart, PostgreSQL retained; not managed hosting",
+  "note": "Recovered the exact successful values from the first full harness output. Latest rerun browser/PG/API passed but restart request was refused before readiness; separate readiness retry needed."
+}

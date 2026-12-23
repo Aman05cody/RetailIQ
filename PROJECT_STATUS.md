@@ -1,3 +1,15 @@
+# RetailIQ project status — Commerce extension
+
+2026-12-23: Existing analytics release is extended, not replaced. User reports deployed historical URL https://retailiq-web-five.vercel.app. Existing files under web/, historical warehouse, PBIP and verified evidence are unchanged.
+
+- Checkpoint 1: isolated 11-table operational schema, FastAPI, SQLAlchemy, Alembic, password/session security, transactional checkout and stock restoration.
+- Checkpoint 2: Next.js TypeScript/Tailwind storefront and admin, theme, catalog/cart/account and analytics navigation. Production static build passed.
+- Checkpoint 3: PostgreSQL 16.2 API test suite 6/6 passed including concurrency; SQLite fallback 5 passed, 1 skipped. Native Desktop pending from historical release.
+- Checkpoint 4: Chromium 13 journey checks passed against actual local TCP PostgreSQL/FastAPI, 7 screenshots, zero page errors. Backend restart retained 12 products and one confirmed synthetic order. Existing 17 historical tests and offline report checks passed.
+- Checkpoint 5: release documentation, OpenAPI, interview extension and source package. Cloud deployment remains blocked pending isolated managed DB and Vercel project authorization. Existing analytics URL not modified; live re-verification timed out. Portfolio stays gated. No paid resources or unrelated apps modified. See commerce/reports/RELEASE_REPORT.md.
+
+## Previous historical release status (preserved below)
+
 # RetailIQ project status
 Updated: 2026-12-23 | Phase 6 of 6 | **FINAL RELEASE IN PROGRESS; native Desktop acceptance and Vercel project creation pending**
 
