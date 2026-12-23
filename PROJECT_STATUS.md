@@ -1,5 +1,13 @@
 # RetailIQ project status — Commerce extension
 
+## Public deployment checkpoint — 2026-12-23
+
+- Created dedicated Render Free Python web service `retailiq-commerce-api` (Singapore), URL assigned: https://retailiq-commerce-api.onrender.com. Root `commerce/api`, build `pip install -r requirements.txt`, start `sh start.sh`, health `/health`. Auto-deploy disabled while secrets are configured. URL assignment is not evidence of a healthy deployment.
+- Neon Free availability checked; isolated `retailiq-commerce` project and `retailiq_commerce` database require owner creation and direct private connection string in Render. No connection credentials received.
+- Vercel connector rejected separate commerce project creation with HTTP 403. Owner must import GitHub manually using the instructions in commerce/README.md.
+- Removed the historical dashboard's bottom captions only; attribution and CC BY-NC-SA 4.0 notice remain in its Dataset & license disclosure. Local Chromium checked six pages at desktop and mobile widths, theme, disclosure and caption absence; zero page errors. 17/17 historical unit tests passed; SQLite commerce 5 passed, 1 PostgreSQL-only group skipped. Historical live redeployment and production end-to-end acceptance not confirmed.
+- No portfolio or résumé changes; production evidence and learning-package updates await the public stack. Native Power BI Desktop verification remains separate and pending.
+
 2026-12-23: Existing analytics release is extended, not replaced. User reports deployed historical URL https://retailiq-web-five.vercel.app. Existing files under web/, historical warehouse, PBIP and verified evidence are unchanged.
 
 - Checkpoint 1: isolated 11-table operational schema, FastAPI, SQLAlchemy, Alembic, password/session security, transactional checkout and stock restoration.
