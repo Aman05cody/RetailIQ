@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "checks": [
+    "new public homepage and actual API catalog",
+    "real WebGL scene and drag",
+    "both themes",
+    "search, sort, price filter and real product detail",
+    "production customer signup",
+    "address, wishlist, bag and login/logout persistence",
+    "simulated checkout, order detail and cancellation",
+    "anonymous admin route protected",
+    "mobile and reduced motion",
+    "historical BI link"
+  ],
+  "page_errors": [],
+  "console_errors": [],
+  "scope": "actual production customer browser; new fictional QA customer and cancelled demo order retained."
+}

@@ -29,7 +29,7 @@ Create a NEW empty database called retailiq_commerce and a dedicated database ro
 5. Once the final HTTPS domain is assigned, update Render `CORS_ORIGINS` to that exact origin, without a trailing slash, and redeploy. Check backend /health, /docs, /products, and verify the browser workflows before advertising the storefront. Private admin access is via /#admin after login; don't publish the credentials.
 6. If updating the historical dashboard footer, redeploy ONLY the existing historical project's latest main revision with its original web root/configuration. Do not repurpose that project for commerce.
 
-Status: Render service URL assigned, database configuration and initial healthy deploy unverified; Vercel API returned 403; owner import required. No production test result or live storefront URL is claimed. Test destructive/concurrent workflows against a separate disposable test database, never shared demo stock. Portfolio updates remain gated on genuine production acceptance.
+**Current production status:** Existing storefront https://retail-iq-smoky.vercel.app/ is deployed and actual public customer workflow verified. Render API is healthy at https://retailiq-commerce-api.onrender.com; isolated Neon commerce schema and persisted customer records were observed. The setup steps above are disaster-recovery/reference only—do not recreate resources. Test destructive/concurrent workflows against a separate disposable test database, never shared demo stock. Private production admin sign-in remains unverified. See [3.0 release evidence](reports/V3_RELEASE_REPORT.md).
 
 ## Architecture and design
 ```mermaid

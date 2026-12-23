@@ -2,10 +2,10 @@
 
 ## RetailIQ 3.0 — Studio Edit redesign (2026-12-23)
 
-- Existing public commerce storefront https://retail-iq-smoky.vercel.app, API https://retailiq-commerce-api.onrender.com, and historical BI https://retailiq-web-five.vercel.app reachable before redesign deployment. Render latest backend deployment is live, exact production CORS verified. Dedicated Neon PostgreSQL 18 commerce schema observed.
+- Existing public commerce storefront https://retail-iq-smoky.vercel.app, API https://retailiq-commerce-api.onrender.com, and historical BI https://retailiq-web-five.vercel.app live. New Studio Edit storefront observed at the production URL after GitHub publication. Render latest backend deployment is live, exact production CORS verified. Dedicated Neon PostgreSQL 18 commerce schema observed.
 - Frontend-only redesign: dynamic original procedural Three.js headphone viewer, PBR studio lighting, drag and keyboard rotation, scroll camera interpolation, reduced-motion and photo fallback, premium catalog, auth/checkout review, dedicated administration and inventory, separate Intelligence hub.
-- Actual local verification: optimized Next.js static build, 6/6 isolated PostgreSQL regression groups, 18 local Chromium journey checks with zero page errors. Production API only: 11 synthetic QA checks including duplicate checkout, cancellation and stock restored 46 → 45 → 46. No production admin credential access or new UI verification claimed.
-- No backend, schema, historical warehouse or Power BI changes. Frontend Git publication and existing Vercel production deployment are separate; verify live revision before portfolio update. Read commerce/reports/V3_RELEASE_REPORT.md for scope and limitations.
+- Actual local verification: optimized Next.js static build, 6/6 isolated PostgreSQL regression groups, 18 local Chromium journey checks with zero page errors. Production API only: 11 synthetic QA checks including duplicate checkout, cancellation and stock restored 46 → 45 → 46. Production browser 10/10 recorded journey groups on the actual redesigned storefront and backend, zero console/page errors; customer checkout/cancellation, login persistence, 3D, responsive UI and anonymous admin protection verified. Production private admin sign-in was not attempted.
+- No backend, schema, historical warehouse or Power BI changes. Frontend publication commit 99267c5340766644b9e2a28df3806b0129e52430; existing Vercel deployment automatically updated and verified. Read commerce/reports/V3_RELEASE_REPORT.md for scope and limitations.
 
 ## Public deployment checkpoint — 2026-12-23
 
