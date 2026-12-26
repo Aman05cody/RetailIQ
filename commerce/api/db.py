@@ -13,7 +13,8 @@ def database_url():
     return value
 
 def engine_for():
-    return create_engine(database_url(),pool_pre_ping=True,pool_size=5,max_overflow=2)
+    return create_engine(database_url(),pool_pre_ping=True,pool_size=5,max_overflow=2,
+                         pool_timeout=12,connect_args={"connect_timeout":12})
 m=MetaData()
 def table(name,*cols): return Table("commerce_"+name,m,*cols)
 def idcol(): return Column("id",Integer,primary_key=True)

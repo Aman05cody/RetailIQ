@@ -122,3 +122,36 @@ def test_concurrent_checkout(setup):
         codes=list(pool.map(lambda args:req("POST","/checkout",args[0],{"address_id":args[1]},args[2]).status_code,[(u,aid1,"concurrent1"),(other,aid2,"concurrent2")]))
     assert sorted(codes)==[201,409]
     assert ok("GET",f"/products/{pid}")["stock"]==0
+
+def test_session_expiry_and_timing(setup):
+    from datetime import datetime,timedelta,timezone
+    from sqlalchemy import update
+    u,other,a,p,body=setup
+    t=ok("POST","/auth/login",body={"email":"customer@example.test","password":"Fictional_test_234"})["token"]
+    resp=req("GET","/account",t)
+    assert resp.status_code==200 and "db_acquire;dur=" in resp.headers["Server-Timing"]
+    with eng.begin() as c:
+        c.execute(update(db.sessions).where(db.sessions.c.digest==main.digest(t)).values(expires_at=datetime.now(timezone.utc)-timedelta(seconds=1)))
+    assert req("GET","/account",t).status_code==401
+    assert req("GET","/account",u).status_code==200
+    assert req("GET","/admin/metrics",u).status_code==403
+    # A reload validates the same opaque token without extending its expiry.
+    assert req("GET","/account",u).status_code==200
+
+def test_catalog_total_and_timing(setup):
+    r=req("GET","/products?limit=1")
+    assert r.status_code==200 and r.json()["total"]>=1
+    assert "_total" not in r.json()["items"][0]
+    assert "db_sql;dur=" in r.headers["Server-Timing"]
+    beyond=req("GET","/products?page=100&limit=1").json()
+    assert beyond["total"]==r.json()["total"] and beyond["items"]==[]
+
+def test_available_filter_excludes_zero_stock(setup):
+    u,other,a,p,body=setup
+    sold=ok("POST","/admin/products",a,{**body,"stock":0,"name":"Sold out filter fixture"},status=201)
+    stocked=ok("POST","/admin/products",a,{**body,"stock":2,"name":"In stock filter fixture"},status=201)
+    all_rows=ok("GET","/products?q=filter fixture")
+    available_rows=ok("GET","/products?q=filter fixture&available=true")
+    assert set(r["id"] for r in all_rows["items"])=={sold["id"],stocked["id"]}
+    assert available_rows["total"]==1
+    assert [r["id"] for r in available_rows["items"]]==[stocked["id"]]

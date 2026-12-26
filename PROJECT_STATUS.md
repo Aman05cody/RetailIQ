@@ -153,3 +153,6 @@ Integer BRL cents instead of floating-point currency. For geography use state/ci
 ## Reproduce
 Run scripts/check_sources.py, scripts/run_etl.py, scripts/validate_exports.py, python -m unittest discover -s tests -v. Follow docs/PHASE_02_ETL.md for PostgreSQL connection and load. Optional Linux single-user test: install pgserver==0.1.4 and run scripts/verify_postgres_standalone.py. Raw and processed CSVs are excluded from code-only checkpoint; download original from publisher then run ETL on a fresh machine.
 
+
+## 26 December 2026 — focused reliability continuation
+Implemented session-restoration and sign-out safeguards, bounded API recovery and request timing, reduced catalog/checkout SQL round trips, confirmed cart mutation coordination and stock filtering. Verified locally: 9 PostgreSQL test groups, 8 SQLite groups (1 concurrency-only skip), 17 historical unit tests, 22 Chromium checks, and successful Next.js static export/TypeScript. See commerce/reports/FINAL_RELEASE_TECHNICAL.md. New hosted deployment and production acceptance are separate gates; no native Power BI verification is claimed.

@@ -118,3 +118,6 @@ See [Windows release handover](docs/WINDOWS_POWERBI_RELEASE.md) for automated se
 These are actual Chromium captures of this static implementation, not native Power BI reports or verified production screenshots.
 
 Latest repeat verification: 28 ETL checks, 8 identical CSV hashes, zero order discrepancies, 13 SQL views/exports, 1,007,605 reconciled cells, 17 unit tests, 153 PBIR schema documents, 24 visible KPI checks, 8 embedded aggregate tables (693 rows). See reports/release. Native Desktop is pending.
+
+## RetailIQ 3.0 focused reliability release (26 December 2026)
+Session restoration and sign-out, database-aware request timing, stock-safe checkout and frontend request coordination are covered by the focused [technical release report](commerce/reports/FINAL_RELEASE_TECHNICAL.md). The approved Studio Edit visual direction and the historical Olist dashboard remain unchanged. Production verification is tracked separately from local regression results.

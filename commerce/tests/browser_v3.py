@@ -22,7 +22,7 @@ with tempfile.TemporaryDirectory() as tmp:
     else:password=os.environ["DEMO_ADMIN_PASSWORD"]
     import main
     api=TestClient(main.app)
-    out=ROOT/"store/out"; screenshots=ROOT/"reports/v3_screenshots";screenshots.mkdir(exist_ok=True)
+    out=ROOT/"store/out"; screenshots=Path(os.environ.get("RETAILIQ_SCREENSHOT_DIR",str(ROOT/"reports/v3_screenshots")));screenshots.mkdir(parents=True,exist_ok=True)
     checks=[];errors=[]
     with sync_playwright() as pw:
         browser=pw.chromium.launch(executable_path=os.environ["CHROMIUM_PATH"],args=["--no-sandbox","--disable-dev-shm-usage","--single-process","--no-zygote","--use-gl=angle","--use-angle=swiftshader","--enable-unsafe-swiftshader"],headless=True)
@@ -46,6 +46,12 @@ with tempfile.TemporaryDirectory() as tmp:
         p=context.new_page();p.on("pageerror",lambda e:errors.append(str(e)))
         p.goto("http://localhost:3000/")
         p.get_by_text("Studio Headphones Pro",exact=True).wait_for(timeout=60000)
+        p.get_by_role("checkbox",name="In stock").check()
+        p.get_by_text("11 products",exact=True).wait_for()
+        assert p.get_by_text("Sold out",exact=True).count()==0
+        p.get_by_role("checkbox",name="In stock").uncheck()
+        p.get_by_text("12 products",exact=True).wait_for()
+        checks.append("In stock excludes actual zero-stock product")
         p.locator("[data-graphics=\"3d\"] canvas").wait_for(timeout=30000)
         p.wait_for_timeout(800)
         canvas=p.locator(".stage-canvas").first
@@ -88,9 +94,25 @@ with tempfile.TemporaryDirectory() as tmp:
         p.get_by_label("Search products").fill("Studio Wireless")
         p.get_by_text("1 products").wait_for()
         p.get_by_role("button",name="Wishlist Studio Wireless Headphones").click()
+        p.get_by_text("Wishlist updated",exact=True).wait_for()
         p.get_by_role("button",name="Add to bag").click()
         p.get_by_text("Cart updated").wait_for()
+        p.get_by_role("button",name="Account",exact=True).click()
+        p.get_by_role("heading",name="Welcome, Browser Demo").wait_for()
+        p.add_init_script("""window.__signedOutFlash=false; new MutationObserver(()=>{if(location.hash==='#account' && sessionStorage.getItem('riq-session') && [...document.querySelectorAll('h1')].some(h=>['Welcome back','Create your account'].includes(h.textContent.trim())))window.__signedOutFlash=true;}).observe(document,{subtree:true,childList:true,characterData:true});""")
+        p.reload(wait_until="domcontentloaded")
+        p.get_by_role("heading",name="Welcome, Browser Demo").wait_for()
+        assert not p.evaluate("window.__signedOutFlash")
+        p.get_by_text("Demo house",exact=True).wait_for()
+        checks.append("account session reload, no signed-out flash")
         p.get_by_role("button",name="Shopping bag").click()
+        p.get_by_role("button",name="Increase quantity").click()
+        p.get_by_text("Cart updated",exact=True).wait_for()
+        assert p.locator(".cart-line .qty").inner_text().strip().replace("\n","")=="−2+"
+        p.get_by_role("button",name="Decrease quantity").click()
+        p.get_by_text("Cart updated",exact=True).wait_for()
+        assert p.locator(".cart-line .qty").inner_text().strip().replace("\n","")=="−1+"
+        checks.append("cart quantity plus/minus with confirmed totals")
         p.get_by_label("Shipping address").select_option(index=1)
         p.screenshot(path=str(screenshots/"Checkout.png"),full_page=True)
         p.get_by_role("button",name="Review order").click()
@@ -98,7 +120,12 @@ with tempfile.TemporaryDirectory() as tmp:
         p.get_by_text("Demo order placed. No payment was collected.").wait_for()
         p.screenshot(path=str(screenshots/"Order_Confirmation.png"),full_page=True)
         checks+=["address","search","wishlist","cart","checkout","order confirmation"]
+        old_token=p.evaluate("sessionStorage.getItem('riq-session')")
         p.get_by_role("button",name="Sign out").click()
+        p.get_by_text("Signed out successfully",exact=True).wait_for()
+        assert p.evaluate("sessionStorage.getItem('riq-session')") is None
+        assert api.get("/account",headers={"Authorization":"Bearer "+old_token}).status_code==401
+        checks.append("sign-out toast and server revocation")
         p.get_by_role("button",name="Account",exact=True).click()
         if p.get_by_text("Already registered? Sign in").is_visible():p.get_by_text("Already registered? Sign in").click()
         p.get_by_label("Email").fill("admin@demo.test")
@@ -150,11 +177,11 @@ with tempfile.TemporaryDirectory() as tmp:
         p.wait_for_timeout(800)
         p.screenshot(path=str(screenshots/"Storefront_Mobile.png"))
         checks+=["theme switch","390px mobile layout"]
-        for width in (768,1024,1440):
+        for width in (320,360,375,414,479,768,1024,1440):
             p.set_viewport_size({"width":width,"height":900})
             p.wait_for_timeout(150)
             assert p.evaluate("document.documentElement.scrollWidth<=window.innerWidth"),width
-        checks.append("768px, 1024px, 1440px no page overflow")
+        checks.append("320px–1440px no page overflow")
         p.emulate_media(reduced_motion="reduce")
         p.reload(wait_until="domcontentloaded")
         p.get_by_role("button",name="Play rotation").wait_for(timeout=30000)
